@@ -1,0 +1,19 @@
+# Dataset is downloaded from Kaggle (see README)
+data/raw/*.csv
+data/processed/*.csv
+
+# Trained model is rebuilt by notebooks/03_model.ipynb
+models/*.joblib
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
