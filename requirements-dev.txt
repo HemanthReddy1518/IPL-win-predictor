@@ -1,0 +1,4 @@
+# Everything needed to rerun the notebooks
+-r requirements.txt
+matplotlib>=3.7
+jupyterlab>=4.0

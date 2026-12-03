@@ -1,0 +1,1056 @@
+id,date,season,match_type,venue,city,batting_team,bowling_team,target,winner,result,result_margin,final_balls
+335982,2008-04-18,2008,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Kolkata Knight Riders,223,Kolkata Knight Riders,runs,140.0,91
+335983,2008-04-19,2008,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Chennai Super Kings,241,Chennai Super Kings,runs,33.0,120
+335984,2008-04-19,2008,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Rajasthan Royals,130,Delhi Capitals,wickets,9.0,91
+335985,2008-04-20,2008,League,Wankhede Stadium,Mumbai,Royal Challengers Bengaluru,Mumbai Indians,166,Royal Challengers Bengaluru,wickets,5.0,118
+335986,2008-04-20,2008,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Sunrisers Hyderabad,111,Kolkata Knight Riders,wickets,5.0,114
+335987,2008-04-21,2008,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Punjab Kings,167,Rajasthan Royals,wickets,6.0,109
+335988,2008-04-22,2008,League,Rajiv Gandhi International Stadium,Hyderabad,Delhi Capitals,Sunrisers Hyderabad,143,Delhi Capitals,wickets,9.0,78
+335989,2008-04-23,2008,League,MA Chidambaram Stadium,Chennai,Mumbai Indians,Chennai Super Kings,209,Chennai Super Kings,runs,6.0,120
+335990,2008-04-24,2008,League,Rajiv Gandhi International Stadium,Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,215,Rajasthan Royals,wickets,3.0,119
+335991,2008-04-25,2008,League,Punjab Cricket Association Stadium,Chandigarh,Mumbai Indians,Punjab Kings,183,Punjab Kings,runs,66.0,120
+335992,2008-04-26,2008,League,M Chinnaswamy Stadium,Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,136,Rajasthan Royals,wickets,7.0,103
+335993,2008-04-26,2008,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Kolkata Knight Riders,148,Chennai Super Kings,wickets,9.0,102
+335994,2008-04-27,2008,League,Dr DY Patil Sports Academy,Mumbai,Sunrisers Hyderabad,Mumbai Indians,155,Sunrisers Hyderabad,wickets,10.0,73
+335995,2008-04-27,2008,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Delhi Capitals,159,Punjab Kings,wickets,4.0,117
+335996,2008-04-28,2008,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,179,Chennai Super Kings,runs,13.0,118
+335997,2008-04-29,2008,League,Eden Gardens,Kolkata,Mumbai Indians,Kolkata Knight Riders,138,Mumbai Indians,wickets,7.0,112
+335998,2008-04-30,2008,League,Feroz Shah Kotla,Delhi,Royal Challengers Bengaluru,Delhi Capitals,192,Delhi Capitals,runs,10.0,120
+335999,2008-05-01,2008,League,Rajiv Gandhi International Stadium,Hyderabad,Punjab Kings,Sunrisers Hyderabad,165,Punjab Kings,wickets,7.0,113
+336000,2008-05-01,2008,League,Sawai Mansingh Stadium,Jaipur,Kolkata Knight Riders,Rajasthan Royals,197,Rajasthan Royals,runs,45.0,115
+336001,2008-05-02,2008,League,MA Chidambaram Stadium,Chennai,Delhi Capitals,Chennai Super Kings,170,Delhi Capitals,wickets,8.0,114
+336003,2008-05-03,2008,League,Punjab Cricket Association Stadium,Chandigarh,Kolkata Knight Riders,Punjab Kings,179,Punjab Kings,runs,9.0,120
+336034,2008-05-03,2008,League,M Chinnaswamy Stadium,Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,157,Royal Challengers Bengaluru,runs,3.0,120
+336004,2008-05-04,2008,League,Dr DY Patil Sports Academy,Mumbai,Delhi Capitals,Mumbai Indians,163,Mumbai Indians,runs,29.0,113
+336005,2008-05-04,2008,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Chennai Super Kings,110,Rajasthan Royals,wickets,8.0,86
+336006,2008-05-05,2008,League,M Chinnaswamy Stadium,Bengaluru,Punjab Kings,Royal Challengers Bengaluru,127,Punjab Kings,wickets,6.0,110
+336007,2008-05-06,2008,League,MA Chidambaram Stadium,Chennai,Sunrisers Hyderabad,Chennai Super Kings,145,Sunrisers Hyderabad,wickets,7.0,108
+336008,2008-05-07,2008,League,Dr DY Patil Sports Academy,Mumbai,Mumbai Indians,Rajasthan Royals,104,Mumbai Indians,wickets,7.0,91
+336009,2008-05-08,2008,League,Feroz Shah Kotla,Delhi,Chennai Super Kings,Delhi Capitals,188,Chennai Super Kings,wickets,4.0,120
+336010,2008-05-08,2008,League,Eden Gardens,Kolkata,Royal Challengers Bengaluru,Kolkata Knight Riders,130,Kolkata Knight Riders,runs,5.0,96
+336011,2008-05-09,2008,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Sunrisers Hyderabad,141,Rajasthan Royals,wickets,8.0,96
+336013,2008-05-10,2008,League,MA Chidambaram Stadium,Chennai,Punjab Kings,Chennai Super Kings,182,Chennai Super Kings,runs,18.0,120
+336014,2008-05-11,2008,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Kolkata Knight Riders,205,Kolkata Knight Riders,runs,23.0,120
+336015,2008-05-11,2008,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Delhi Capitals,157,Rajasthan Royals,wickets,3.0,114
+336016,2008-05-12,2008,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Royal Challengers Bengaluru,144,Punjab Kings,wickets,9.0,94
+336017,2008-05-13,2008,League,Eden Gardens,Kolkata,Delhi Capitals,Kolkata Knight Riders,134,Kolkata Knight Riders,runs,23.0,107
+336018,2008-05-14,2008,League,Wankhede Stadium,Mumbai,Mumbai Indians,Chennai Super Kings,157,Mumbai Indians,wickets,9.0,83
+336020,2008-05-15,2008,League,Feroz Shah Kotla,Delhi,Sunrisers Hyderabad,Delhi Capitals,195,Delhi Capitals,runs,12.0,120
+336021,2008-05-16,2008,League,Wankhede Stadium,Mumbai,Mumbai Indians,Kolkata Knight Riders,68,Mumbai Indians,wickets,8.0,33
+336023,2008-05-17,2008,League,Sawai Mansingh Stadium,Jaipur,Royal Challengers Bengaluru,Rajasthan Royals,198,Rajasthan Royals,runs,65.0,120
+336024,2008-05-18,2008,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,179,Mumbai Indians,runs,25.0,120
+336026,2008-05-19,2008,League,M Chinnaswamy Stadium,Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,155,Delhi Capitals,wickets,5.0,110
+336027,2008-05-20,2008,League,Eden Gardens,Kolkata,Rajasthan Royals,Kolkata Knight Riders,148,Rajasthan Royals,wickets,6.0,99
+336028,2008-05-21,2008,League,Wankhede Stadium,Mumbai,Mumbai Indians,Punjab Kings,190,Punjab Kings,runs,1.0,120
+336029,2008-05-21,2008,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,127,Royal Challengers Bengaluru,runs,14.0,120
+336031,2008-05-23,2008,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Sunrisers Hyderabad,176,Punjab Kings,wickets,6.0,117
+336032,2008-05-24,2008,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Mumbai Indians,177,Delhi Capitals,wickets,5.0,119
+336033,2008-05-24,2008,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Rajasthan Royals,212,Rajasthan Royals,runs,10.0,120
+336002,2008-05-25,2008,League,Rajiv Gandhi International Stadium,Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,166,Royal Challengers Bengaluru,wickets,5.0,114
+336035,2008-05-25,2008,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Punjab Kings,175,Kolkata Knight Riders,wickets,3.0,118
+336036,2008-05-26,2008,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Mumbai Indians,146,Rajasthan Royals,wickets,5.0,120
+336037,2008-05-27,2008,League,Rajiv Gandhi International Stadium,Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,148,Chennai Super Kings,wickets,7.0,116
+336012,2008-05-28,2008,League,M Chinnaswamy Stadium,Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,123,Mumbai Indians,wickets,9.0,96
+336019,2008-05-28,2008,League,Punjab Cricket Association Stadium,Chandigarh,Rajasthan Royals,Punjab Kings,222,Punjab Kings,runs,41.0,120
+336038,2008-05-30,2008,Semi Final,Wankhede Stadium,Mumbai,Delhi Capitals,Rajasthan Royals,193,Rajasthan Royals,runs,105.0,97
+336039,2008-05-31,2008,Semi Final,Wankhede Stadium,Mumbai,Chennai Super Kings,Punjab Kings,113,Chennai Super Kings,wickets,9.0,89
+336040,2008-06-01,2008,Final,Dr DY Patil Sports Academy,Mumbai,Rajasthan Royals,Chennai Super Kings,164,Rajasthan Royals,wickets,3.0,120
+392181,2009-04-18,2009,League,Newlands,Cape Town,Chennai Super Kings,Mumbai Indians,166,Mumbai Indians,runs,19.0,120
+392182,2009-04-18,2009,League,Newlands,Cape Town,Rajasthan Royals,Royal Challengers Bengaluru,134,Royal Challengers Bengaluru,runs,75.0,91
+392184,2009-04-19,2009,League,Newlands,Cape Town,Sunrisers Hyderabad,Kolkata Knight Riders,102,Sunrisers Hyderabad,wickets,8.0,79
+392185,2009-04-20,2009,League,St George's Park,Port Elizabeth,Royal Challengers Bengaluru,Chennai Super Kings,180,Chennai Super Kings,runs,92.0,92
+392188,2009-04-22,2009,League,Newlands,Cape Town,Royal Challengers Bengaluru,Sunrisers Hyderabad,185,Sunrisers Hyderabad,runs,24.0,120
+392189,2009-04-23,2009,League,Kingsmead,Durban,Chennai Super Kings,Delhi Capitals,190,Delhi Capitals,runs,9.0,120
+392191,2009-04-24,2009,League,Kingsmead,Durban,Punjab Kings,Royal Challengers Bengaluru,169,Punjab Kings,wickets,7.0,114
+392192,2009-04-25,2009,League,Kingsmead,Durban,Mumbai Indians,Sunrisers Hyderabad,169,Sunrisers Hyderabad,runs,12.0,120
+392194,2009-04-26,2009,League,St George's Park,Port Elizabeth,Delhi Capitals,Royal Challengers Bengaluru,150,Delhi Capitals,wickets,6.0,116
+392195,2009-04-26,2009,League,Newlands,Cape Town,Rajasthan Royals,Punjab Kings,140,Punjab Kings,runs,27.0,120
+392196,2009-04-27,2009,League,Kingsmead,Durban,Sunrisers Hyderabad,Chennai Super Kings,166,Sunrisers Hyderabad,wickets,6.0,117
+392197,2009-04-27,2009,League,St George's Park,Port Elizabeth,Kolkata Knight Riders,Mumbai Indians,188,Mumbai Indians,runs,92.0,92
+392198,2009-04-28,2009,League,SuperSport Park,Centurion,Rajasthan Royals,Delhi Capitals,144,Rajasthan Royals,wickets,5.0,112
+392199,2009-04-29,2009,League,Kingsmead,Durban,Royal Challengers Bengaluru,Kolkata Knight Riders,140,Royal Challengers Bengaluru,wickets,5.0,119
+392200,2009-04-29,2009,League,Kingsmead,Durban,Mumbai Indians,Punjab Kings,120,Punjab Kings,runs,3.0,120
+392201,2009-04-30,2009,League,SuperSport Park,Centurion,Delhi Capitals,Sunrisers Hyderabad,149,Delhi Capitals,wickets,6.0,112
+392202,2009-04-30,2009,League,SuperSport Park,Centurion,Rajasthan Royals,Chennai Super Kings,165,Chennai Super Kings,runs,38.0,117
+392203,2009-05-01,2009,League,Buffalo Park,East London,Kolkata Knight Riders,Mumbai Indians,149,Mumbai Indians,runs,9.0,120
+392204,2009-05-01,2009,League,Kingsmead,Durban,Punjab Kings,Royal Challengers Bengaluru,146,Royal Challengers Bengaluru,runs,8.0,120
+392205,2009-05-02,2009,League,St George's Park,Port Elizabeth,Rajasthan Royals,Sunrisers Hyderabad,142,Rajasthan Royals,wickets,3.0,118
+392206,2009-05-02,2009,League,New Wanderers Stadium,Johannesburg,Delhi Capitals,Chennai Super Kings,164,Chennai Super Kings,runs,18.0,120
+392207,2009-05-03,2009,League,St George's Park,Port Elizabeth,Punjab Kings,Kolkata Knight Riders,154,Punjab Kings,wickets,6.0,120
+392208,2009-05-03,2009,League,New Wanderers Stadium,Johannesburg,Royal Challengers Bengaluru,Mumbai Indians,150,Royal Challengers Bengaluru,wickets,9.0,109
+392209,2009-05-04,2009,League,Buffalo Park,East London,Sunrisers Hyderabad,Chennai Super Kings,179,Chennai Super Kings,runs,78.0,88
+392210,2009-05-05,2009,League,Kingsmead,Durban,Punjab Kings,Rajasthan Royals,212,Rajasthan Royals,runs,78.0,120
+392211,2009-05-05,2009,League,Kingsmead,Durban,Delhi Capitals,Kolkata Knight Riders,155,Delhi Capitals,wickets,9.0,114
+392212,2009-05-06,2009,League,SuperSport Park,Centurion,Mumbai Indians,Sunrisers Hyderabad,146,Sunrisers Hyderabad,runs,19.0,120
+392213,2009-05-07,2009,League,SuperSport Park,Centurion,Rajasthan Royals,Royal Challengers Bengaluru,106,Rajasthan Royals,wickets,7.0,90
+392215,2009-05-08,2009,League,Buffalo Park,East London,Delhi Capitals,Mumbai Indians,117,Delhi Capitals,wickets,7.0,113
+392216,2009-05-09,2009,League,De Beers Diamond Oval,Kimberley,Punjab Kings,Sunrisers Hyderabad,169,Punjab Kings,wickets,3.0,119
+392217,2009-05-09,2009,League,De Beers Diamond Oval,Kimberley,Chennai Super Kings,Rajasthan Royals,141,Chennai Super Kings,wickets,7.0,110
+392218,2009-05-10,2009,League,St George's Park,Port Elizabeth,Royal Challengers Bengaluru,Mumbai Indians,158,Mumbai Indians,runs,16.0,120
+392219,2009-05-10,2009,League,New Wanderers Stadium,Johannesburg,Delhi Capitals,Kolkata Knight Riders,124,Delhi Capitals,wickets,7.0,103
+392220,2009-05-11,2009,League,De Beers Diamond Oval,Kimberley,Rajasthan Royals,Sunrisers Hyderabad,167,Sunrisers Hyderabad,runs,53.0,117
+392221,2009-05-12,2009,League,SuperSport Park,Centurion,Royal Challengers Bengaluru,Kolkata Knight Riders,174,Royal Challengers Bengaluru,wickets,6.0,116
+392222,2009-05-12,2009,League,SuperSport Park,Centurion,Mumbai Indians,Punjab Kings,120,Mumbai Indians,wickets,8.0,98
+392223,2009-05-13,2009,League,Kingsmead,Durban,Sunrisers Hyderabad,Delhi Capitals,174,Delhi Capitals,runs,12.0,118
+392224,2009-05-14,2009,League,Kingsmead,Durban,Royal Challengers Bengaluru,Chennai Super Kings,130,Royal Challengers Bengaluru,wickets,2.0,118
+392225,2009-05-14,2009,League,Kingsmead,Durban,Mumbai Indians,Rajasthan Royals,146,Rajasthan Royals,runs,2.0,119
+392226,2009-05-15,2009,League,OUTsurance Oval,Bloemfontein,Punjab Kings,Delhi Capitals,121,Punjab Kings,wickets,6.0,115
+392227,2009-05-16,2009,League,St George's Park,Port Elizabeth,Chennai Super Kings,Mumbai Indians,148,Chennai Super Kings,wickets,7.0,115
+392228,2009-05-16,2009,League,New Wanderers Stadium,Johannesburg,Sunrisers Hyderabad,Kolkata Knight Riders,161,Sunrisers Hyderabad,wickets,6.0,120
+392229,2009-05-17,2009,League,New Wanderers Stadium,Johannesburg,Sunrisers Hyderabad,Punjab Kings,135,Punjab Kings,runs,1.0,120
+392230,2009-05-17,2009,League,OUTsurance Oval,Bloemfontein,Rajasthan Royals,Delhi Capitals,151,Delhi Capitals,runs,14.0,120
+392231,2009-05-18,2009,League,SuperSport Park,Centurion,Kolkata Knight Riders,Chennai Super Kings,189,Kolkata Knight Riders,wickets,7.0,120
+392232,2009-05-19,2009,League,New Wanderers Stadium,Johannesburg,Royal Challengers Bengaluru,Delhi Capitals,135,Royal Challengers Bengaluru,wickets,7.0,114
+392233,2009-05-20,2009,League,Kingsmead,Durban,Kolkata Knight Riders,Rajasthan Royals,102,Kolkata Knight Riders,wickets,4.0,117
+392234,2009-05-20,2009,League,Kingsmead,Durban,Punjab Kings,Chennai Super Kings,117,Chennai Super Kings,runs,24.0,120
+392235,2009-05-21,2009,League,SuperSport Park,Centurion,Delhi Capitals,Mumbai Indians,166,Delhi Capitals,wickets,4.0,105
+392236,2009-05-21,2009,League,SuperSport Park,Centurion,Sunrisers Hyderabad,Royal Challengers Bengaluru,171,Royal Challengers Bengaluru,runs,12.0,120
+392237,2009-05-22,2009,Semi Final,SuperSport Park,Centurion,Sunrisers Hyderabad,Delhi Capitals,154,Sunrisers Hyderabad,wickets,6.0,106
+392238,2009-05-23,2009,Semi Final,New Wanderers Stadium,Johannesburg,Royal Challengers Bengaluru,Chennai Super Kings,147,Royal Challengers Bengaluru,wickets,6.0,113
+392239,2009-05-24,2009,Final,New Wanderers Stadium,Johannesburg,Royal Challengers Bengaluru,Sunrisers Hyderabad,144,Sunrisers Hyderabad,runs,6.0,120
+419106,2010-03-12,2010,League,Dr DY Patil Sports Academy,Mumbai,Sunrisers Hyderabad,Kolkata Knight Riders,162,Kolkata Knight Riders,runs,11.0,120
+419107,2010-03-13,2010,League,Brabourne Stadium,Mumbai,Rajasthan Royals,Mumbai Indians,213,Mumbai Indians,runs,4.0,120
+419108,2010-03-13,2010,League,Punjab Cricket Association Stadium,Chandigarh,Delhi Capitals,Punjab Kings,143,Delhi Capitals,wickets,5.0,119
+419109,2010-03-14,2010,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Royal Challengers Bengaluru,136,Kolkata Knight Riders,wickets,7.0,116
+419110,2010-03-14,2010,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Sunrisers Hyderabad,191,Sunrisers Hyderabad,runs,31.0,120
+419111,2010-03-15,2010,League,Sardar Patel Stadium,Ahmedabad,Delhi Capitals,Rajasthan Royals,142,Delhi Capitals,wickets,6.0,103
+419112,2010-03-16,2010,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Punjab Kings,204,Royal Challengers Bengaluru,wickets,8.0,113
+419113,2010-03-16,2010,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Chennai Super Kings,165,Chennai Super Kings,runs,55.0,116
+419114,2010-03-17,2010,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Mumbai Indians,219,Mumbai Indians,runs,98.0,99
+419115,2010-03-18,2010,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Rajasthan Royals,93,Royal Challengers Bengaluru,wickets,10.0,64
+419116,2010-03-19,2010,League,Feroz Shah Kotla,Delhi,Chennai Super Kings,Delhi Capitals,186,Chennai Super Kings,wickets,5.0,115
+419117,2010-03-19,2010,League,Barabati Stadium,Cuttack,Punjab Kings,Sunrisers Hyderabad,171,Sunrisers Hyderabad,runs,6.0,120
+419118,2010-03-20,2010,League,Sardar Patel Stadium,Ahmedabad,Kolkata Knight Riders,Rajasthan Royals,169,Rajasthan Royals,runs,34.0,120
+419119,2010-03-20,2010,League,Brabourne Stadium,Mumbai,Royal Challengers Bengaluru,Mumbai Indians,152,Royal Challengers Bengaluru,wickets,7.0,115
+419120,2010-03-21,2010,League,Barabati Stadium,Cuttack,Delhi Capitals,Sunrisers Hyderabad,172,Sunrisers Hyderabad,runs,10.0,120
+419122,2010-03-22,2010,League,Brabourne Stadium,Mumbai,Mumbai Indians,Kolkata Knight Riders,156,Mumbai Indians,wickets,7.0,111
+419123,2010-03-23,2010,League,M Chinnaswamy Stadium,Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,172,Royal Challengers Bengaluru,runs,36.0,120
+419124,2010-03-24,2010,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Rajasthan Royals,184,Rajasthan Royals,runs,31.0,115
+419125,2010-03-25,2010,League,Brabourne Stadium,Mumbai,Mumbai Indians,Chennai Super Kings,181,Mumbai Indians,wickets,5.0,114
+419128,2010-03-25,2010,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Delhi Capitals,184,Delhi Capitals,runs,17.0,120
+419126,2010-03-26,2010,League,Sardar Patel Stadium,Ahmedabad,Rajasthan Royals,Sunrisers Hyderabad,149,Rajasthan Royals,wickets,8.0,94
+419127,2010-03-27,2010,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Kolkata Knight Riders,184,Kolkata Knight Riders,runs,39.0,120
+419129,2010-03-28,2010,League,Sardar Patel Stadium,Ahmedabad,Chennai Super Kings,Rajasthan Royals,178,Rajasthan Royals,runs,17.0,120
+419130,2010-03-28,2010,League,Dr DY Patil Sports Academy,Mumbai,Sunrisers Hyderabad,Mumbai Indians,173,Mumbai Indians,runs,41.0,106
+419131,2010-03-29,2010,League,Feroz Shah Kotla,Delhi,Kolkata Knight Riders,Delhi Capitals,178,Delhi Capitals,runs,40.0,120
+419132,2010-03-30,2010,League,Brabourne Stadium,Mumbai,Mumbai Indians,Punjab Kings,164,Mumbai Indians,wickets,4.0,117
+419133,2010-03-31,2010,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,162,Chennai Super Kings,wickets,5.0,113
+419134,2010-03-31,2010,League,Feroz Shah Kotla,Delhi,Rajasthan Royals,Delhi Capitals,189,Delhi Capitals,runs,67.0,106
+419135,2010-04-01,2010,League,Eden Gardens,Kolkata,Sunrisers Hyderabad,Kolkata Knight Riders,182,Kolkata Knight Riders,runs,24.0,120
+419136,2010-04-02,2010,League,Punjab Cricket Association Stadium,Chandigarh,Royal Challengers Bengaluru,Punjab Kings,182,Royal Challengers Bengaluru,wickets,6.0,115
+419137,2010-04-03,2010,League,MA Chidambaram Stadium,Chennai,Rajasthan Royals,Chennai Super Kings,247,Chennai Super Kings,runs,23.0,120
+419138,2010-04-03,2010,League,Brabourne Stadium,Mumbai,Sunrisers Hyderabad,Mumbai Indians,179,Mumbai Indians,runs,63.0,110
+419139,2010-04-04,2010,League,Eden Gardens,Kolkata,Punjab Kings,Kolkata Knight Riders,201,Punjab Kings,wickets,8.0,110
+419140,2010-04-04,2010,League,Feroz Shah Kotla,Delhi,Royal Challengers Bengaluru,Delhi Capitals,185,Delhi Capitals,runs,37.0,120
+419141,2010-04-05,2010,League,Vidarbha Cricket Association Stadium,Nagpur,Sunrisers Hyderabad,Rajasthan Royals,160,Rajasthan Royals,runs,2.0,119
+419142,2010-04-06,2010,League,MA Chidambaram Stadium,Chennai,Mumbai Indians,Chennai Super Kings,166,Chennai Super Kings,runs,24.0,120
+419143,2010-04-07,2010,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Punjab Kings,154,Rajasthan Royals,wickets,9.0,90
+419144,2010-04-07,2010,League,Eden Gardens,Kolkata,Delhi Capitals,Kolkata Knight Riders,182,Kolkata Knight Riders,runs,14.0,120
+419145,2010-04-08,2010,League,M Chinnaswamy Stadium,Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,185,Sunrisers Hyderabad,wickets,7.0,116
+419146,2010-04-09,2010,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Mumbai Indians,155,Punjab Kings,wickets,6.0,116
+419147,2010-04-10,2010,League,Vidarbha Cricket Association Stadium,Nagpur,Sunrisers Hyderabad,Chennai Super Kings,139,Sunrisers Hyderabad,wickets,6.0,115
+419148,2010-04-10,2010,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Kolkata Knight Riders,161,Royal Challengers Bengaluru,wickets,7.0,103
+419149,2010-04-11,2010,League,Feroz Shah Kotla,Delhi,Punjab Kings,Delhi Capitals,112,Punjab Kings,wickets,7.0,112
+419150,2010-04-11,2010,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Mumbai Indians,175,Mumbai Indians,runs,37.0,120
+419151,2010-04-12,2010,League,Vidarbha Cricket Association Stadium,Nagpur,Royal Challengers Bengaluru,Sunrisers Hyderabad,152,Sunrisers Hyderabad,runs,13.0,118
+419152,2010-04-13,2010,League,Brabourne Stadium,Mumbai,Delhi Capitals,Mumbai Indians,184,Mumbai Indians,runs,39.0,120
+419153,2010-04-13,2010,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Kolkata Knight Riders,140,Chennai Super Kings,wickets,9.0,81
+419154,2010-04-14,2010,League,Sawai Mansingh Stadium,Jaipur,Royal Challengers Bengaluru,Rajasthan Royals,131,Royal Challengers Bengaluru,wickets,5.0,94
+419155,2010-04-15,2010,League,MA Chidambaram Stadium,Chennai,Delhi Capitals,Chennai Super Kings,113,Delhi Capitals,wickets,6.0,112
+419156,2010-04-16,2010,League,Himachal Pradesh Cricket Association Stadium,Dharamsala,Sunrisers Hyderabad,Punjab Kings,175,Sunrisers Hyderabad,wickets,5.0,115
+419157,2010-04-17,2010,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Mumbai Indians,192,Mumbai Indians,runs,57.0,120
+419158,2010-04-17,2010,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Rajasthan Royals,133,Kolkata Knight Riders,wickets,8.0,97
+419159,2010-04-18,2010,League,Himachal Pradesh Cricket Association Stadium,Dharamsala,Chennai Super Kings,Punjab Kings,193,Chennai Super Kings,wickets,6.0,118
+419160,2010-04-18,2010,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Sunrisers Hyderabad,146,Sunrisers Hyderabad,runs,11.0,120
+419161,2010-04-19,2010,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Mumbai Indians,134,Kolkata Knight Riders,wickets,9.0,105
+419162,2010-04-21,2010,Semi Final,Dr DY Patil Sports Academy,Mumbai,Royal Challengers Bengaluru,Mumbai Indians,185,Mumbai Indians,runs,35.0,120
+419163,2010-04-22,2010,Semi Final,Dr DY Patil Sports Academy,Mumbai,Sunrisers Hyderabad,Chennai Super Kings,143,Chennai Super Kings,runs,38.0,116
+419164,2010-04-24,2010,3rd Place Play-Off,Dr DY Patil Sports Academy,Mumbai,Royal Challengers Bengaluru,Sunrisers Hyderabad,83,Royal Challengers Bengaluru,wickets,9.0,83
+419165,2010-04-25,2010,Final,Dr DY Patil Sports Academy,Mumbai,Mumbai Indians,Chennai Super Kings,169,Chennai Super Kings,runs,22.0,120
+501198,2011-04-08,2011,League,MA Chidambaram Stadium,Chennai,Kolkata Knight Riders,Chennai Super Kings,154,Chennai Super Kings,runs,2.0,120
+501199,2011-04-09,2011,League,Rajiv Gandhi International Stadium,Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,138,Rajasthan Royals,wickets,8.0,113
+501200,2011-04-09,2011,League,Nehru Stadium,Kochi,Royal Challengers Bengaluru,Kochi Tuskers Kerala,162,Royal Challengers Bengaluru,wickets,6.0,112
+501201,2011-04-10,2011,League,Feroz Shah Kotla,Delhi,Mumbai Indians,Delhi Capitals,96,Mumbai Indians,wickets,8.0,101
+501202,2011-04-10,2011,League,Dr DY Patil Sports Academy,Mumbai,Pune Warriors,Punjab Kings,113,Pune Warriors,wickets,7.0,79
+501203,2011-04-11,2011,League,Eden Gardens,Kolkata,Sunrisers Hyderabad,Kolkata Knight Riders,164,Kolkata Knight Riders,runs,9.0,120
+501204,2011-04-12,2011,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Delhi Capitals,152,Rajasthan Royals,wickets,6.0,111
+501205,2011-04-12,2011,League,M Chinnaswamy Stadium,Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,141,Mumbai Indians,wickets,9.0,111
+501206,2011-04-13,2011,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Chennai Super Kings,189,Punjab Kings,wickets,6.0,115
+501207,2011-04-13,2011,League,Dr DY Patil Sports Academy,Mumbai,Pune Warriors,Kochi Tuskers Kerala,149,Pune Warriors,wickets,4.0,113
+501208,2011-04-14,2011,League,Rajiv Gandhi International Stadium,Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,176,Sunrisers Hyderabad,runs,33.0,120
+501209,2011-04-15,2011,League,Sawai Mansingh Stadium,Jaipur,Kolkata Knight Riders,Rajasthan Royals,160,Kolkata Knight Riders,wickets,9.0,111
+501210,2011-04-15,2011,League,Wankhede Stadium,Mumbai,Kochi Tuskers Kerala,Mumbai Indians,183,Kochi Tuskers Kerala,wickets,8.0,114
+501211,2011-04-16,2011,League,MA Chidambaram Stadium,Chennai,Royal Challengers Bengaluru,Chennai Super Kings,184,Chennai Super Kings,runs,21.0,120
+501212,2011-04-16,2011,League,Rajiv Gandhi International Stadium,Hyderabad,Punjab Kings,Sunrisers Hyderabad,166,Punjab Kings,wickets,8.0,106
+501213,2011-04-17,2011,League,Dr DY Patil Sports Academy,Mumbai,Delhi Capitals,Pune Warriors,188,Delhi Capitals,wickets,3.0,116
+501214,2011-04-17,2011,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Rajasthan Royals,82,Kolkata Knight Riders,wickets,8.0,83
+501216,2011-04-19,2011,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Sunrisers Hyderabad,169,Sunrisers Hyderabad,runs,16.0,120
+501218,2011-04-20,2011,League,Wankhede Stadium,Mumbai,Mumbai Indians,Pune Warriors,119,Mumbai Indians,wickets,7.0,120
+501219,2011-04-20,2011,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Kochi Tuskers Kerala,133,Kochi Tuskers Kerala,runs,6.0,120
+501220,2011-04-21,2011,League,Punjab Cricket Association Stadium,Chandigarh,Rajasthan Royals,Punjab Kings,196,Punjab Kings,runs,48.0,120
+501221,2011-04-22,2011,League,Wankhede Stadium,Mumbai,Chennai Super Kings,Mumbai Indians,165,Mumbai Indians,runs,8.0,120
+501222,2011-04-22,2011,League,Eden Gardens,Kolkata,Royal Challengers Bengaluru,Kolkata Knight Riders,172,Royal Challengers Bengaluru,wickets,9.0,109
+501223,2011-04-23,2011,League,Feroz Shah Kotla,Delhi,Punjab Kings,Delhi Capitals,232,Delhi Capitals,runs,29.0,120
+501224,2011-04-24,2011,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,173,Mumbai Indians,runs,37.0,120
+501225,2011-04-24,2011,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Kochi Tuskers Kerala,110,Rajasthan Royals,wickets,8.0,85
+501226,2011-04-25,2011,League,MA Chidambaram Stadium,Chennai,Pune Warriors,Chennai Super Kings,143,Chennai Super Kings,runs,25.0,120
+501227,2011-04-26,2011,League,Feroz Shah Kotla,Delhi,Royal Challengers Bengaluru,Delhi Capitals,161,Royal Challengers Bengaluru,wickets,3.0,117
+501228,2011-04-27,2011,League,Dr DY Patil Sports Academy,Mumbai,Chennai Super Kings,Pune Warriors,142,Chennai Super Kings,wickets,8.0,117
+501229,2011-04-27,2011,League,Nehru Stadium,Kochi,Kochi Tuskers Kerala,Sunrisers Hyderabad,130,Sunrisers Hyderabad,runs,55.0,99
+501230,2011-04-28,2011,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Kolkata Knight Riders,149,Kolkata Knight Riders,runs,17.0,120
+501231,2011-04-29,2011,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Mumbai Indians,95,Rajasthan Royals,wickets,7.0,109
+501232,2011-04-29,2011,League,M Chinnaswamy Stadium,Bengaluru,Pune Warriors,Royal Challengers Bengaluru,182,Royal Challengers Bengaluru,runs,26.0,120
+501233,2011-04-30,2011,League,Nehru Stadium,Kochi,Kochi Tuskers Kerala,Delhi Capitals,158,Delhi Capitals,runs,38.0,113
+501234,2011-04-30,2011,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Punjab Kings,120,Kolkata Knight Riders,wickets,8.0,104
+501235,2011-05-01,2011,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Pune Warriors,144,Rajasthan Royals,wickets,6.0,117
+501236,2011-05-01,2011,League,MA Chidambaram Stadium,Chennai,Sunrisers Hyderabad,Chennai Super Kings,166,Chennai Super Kings,runs,19.0,120
+501237,2011-05-02,2011,League,Wankhede Stadium,Mumbai,Punjab Kings,Mumbai Indians,160,Mumbai Indians,runs,23.0,120
+501238,2011-05-02,2011,League,Feroz Shah Kotla,Delhi,Kochi Tuskers Kerala,Delhi Capitals,141,Kochi Tuskers Kerala,wickets,7.0,90
+501239,2011-05-03,2011,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Kolkata Knight Riders,170,Kolkata Knight Riders,runs,20.0,120
+501240,2011-05-04,2011,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Rajasthan Royals,148,Chennai Super Kings,wickets,8.0,112
+501241,2011-05-04,2011,League,Dr DY Patil Sports Academy,Mumbai,Pune Warriors,Mumbai Indians,161,Mumbai Indians,runs,21.0,120
+501242,2011-05-05,2011,League,Nehru Stadium,Kochi,Kolkata Knight Riders,Kochi Tuskers Kerala,157,Kochi Tuskers Kerala,runs,17.0,120
+501243,2011-05-05,2011,League,Rajiv Gandhi International Stadium,Hyderabad,Delhi Capitals,Sunrisers Hyderabad,176,Delhi Capitals,wickets,4.0,114
+501244,2011-05-06,2011,League,M Chinnaswamy Stadium,Bengaluru,Punjab Kings,Royal Challengers Bengaluru,206,Royal Challengers Bengaluru,runs,85.0,120
+501246,2011-05-07,2011,League,Wankhede Stadium,Mumbai,Delhi Capitals,Mumbai Indians,179,Mumbai Indians,runs,32.0,119
+501247,2011-05-08,2011,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Kochi Tuskers Kerala,126,Royal Challengers Bengaluru,wickets,9.0,79
+501248,2011-05-08,2011,League,Punjab Cricket Association Stadium,Chandigarh,Pune Warriors,Punjab Kings,120,Pune Warriors,wickets,5.0,103
+501249,2011-05-09,2011,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Chennai Super Kings,197,Chennai Super Kings,runs,63.0,117
+501250,2011-05-10,2011,League,Rajiv Gandhi International Stadium,Hyderabad,Pune Warriors,Sunrisers Hyderabad,137,Pune Warriors,wickets,6.0,110
+501251,2011-05-10,2011,League,Punjab Cricket Association Stadium,Chandigarh,Mumbai Indians,Punjab Kings,164,Punjab Kings,runs,76.0,77
+501252,2011-05-11,2011,League,Sawai Mansingh Stadium,Jaipur,Royal Challengers Bengaluru,Rajasthan Royals,147,Royal Challengers Bengaluru,wickets,9.0,102
+501253,2011-05-12,2011,League,MA Chidambaram Stadium,Chennai,Delhi Capitals,Chennai Super Kings,177,Chennai Super Kings,runs,18.0,120
+501254,2011-05-13,2011,League,Holkar Cricket Stadium,Indore,Punjab Kings,Kochi Tuskers Kerala,179,Punjab Kings,wickets,6.0,113
+501256,2011-05-14,2011,League,Wankhede Stadium,Mumbai,Mumbai Indians,Sunrisers Hyderabad,136,Sunrisers Hyderabad,runs,10.0,120
+501257,2011-05-15,2011,League,Himachal Pradesh Cricket Association Stadium,Dharamsala,Delhi Capitals,Punjab Kings,171,Punjab Kings,runs,29.0,120
+501258,2011-05-15,2011,League,Holkar Cricket Stadium,Indore,Kochi Tuskers Kerala,Rajasthan Royals,98,Kochi Tuskers Kerala,wickets,8.0,44
+501259,2011-05-16,2011,League,Dr DY Patil Sports Academy,Mumbai,Sunrisers Hyderabad,Pune Warriors,137,Sunrisers Hyderabad,wickets,6.0,116
+501260,2011-05-17,2011,League,Himachal Pradesh Cricket Association Stadium,Dharamsala,Royal Challengers Bengaluru,Punjab Kings,233,Punjab Kings,runs,111.0,102
+501261,2011-05-18,2011,League,MA Chidambaram Stadium,Chennai,Kochi Tuskers Kerala,Chennai Super Kings,153,Chennai Super Kings,runs,11.0,120
+501262,2011-05-19,2011,League,Dr DY Patil Sports Academy,Mumbai,Kolkata Knight Riders,Pune Warriors,119,Kolkata Knight Riders,wickets,7.0,100
+501263,2011-05-20,2011,League,Wankhede Stadium,Mumbai,Rajasthan Royals,Mumbai Indians,134,Rajasthan Royals,wickets,10.0,79
+501264,2011-05-21,2011,League,Himachal Pradesh Cricket Association Stadium,Dharamsala,Punjab Kings,Sunrisers Hyderabad,199,Sunrisers Hyderabad,runs,82.0,114
+501266,2011-05-22,2011,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,129,Royal Challengers Bengaluru,wickets,8.0,108
+501267,2011-05-22,2011,League,Eden Gardens,Kolkata,Mumbai Indians,Kolkata Knight Riders,176,Mumbai Indians,wickets,5.0,120
+501268,2011-05-24,2011,Qualifier 1,Wankhede Stadium,Mumbai,Chennai Super Kings,Royal Challengers Bengaluru,176,Chennai Super Kings,wickets,6.0,118
+501269,2011-05-25,2011,Elimination Final,Wankhede Stadium,Mumbai,Mumbai Indians,Kolkata Knight Riders,148,Mumbai Indians,wickets,4.0,116
+501270,2011-05-27,2011,Qualifier 2,MA Chidambaram Stadium,Chennai,Mumbai Indians,Royal Challengers Bengaluru,186,Royal Challengers Bengaluru,runs,43.0,120
+501271,2011-05-28,2011,Final,MA Chidambaram Stadium,Chennai,Royal Challengers Bengaluru,Chennai Super Kings,206,Chennai Super Kings,runs,58.0,120
+548306,2012-04-04,2012,League,MA Chidambaram Stadium,Chennai,Mumbai Indians,Chennai Super Kings,113,Mumbai Indians,wickets,8.0,101
+548307,2012-04-05,2012,League,Eden Gardens,Kolkata,Delhi Capitals,Kolkata Knight Riders,98,Delhi Capitals,wickets,8.0,67
+548308,2012-04-06,2012,League,Wankhede Stadium,Mumbai,Mumbai Indians,Pune Warriors,130,Pune Warriors,runs,28.0,120
+548309,2012-04-06,2012,League,Sawai Mansingh Stadium,Jaipur,Punjab Kings,Rajasthan Royals,192,Rajasthan Royals,runs,31.0,120
+548310,2012-04-07,2012,League,M Chinnaswamy Stadium,Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,158,Royal Challengers Bengaluru,runs,20.0,120
+548311,2012-04-07,2012,League,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,Sunrisers Hyderabad,Chennai Super Kings,194,Chennai Super Kings,runs,74.0,103
+548312,2012-04-08,2012,League,Sawai Mansingh Stadium,Jaipur,Kolkata Knight Riders,Rajasthan Royals,165,Rajasthan Royals,runs,22.0,120
+548313,2012-04-08,2012,League,Subrata Roy Sahara Stadium,Pune,Punjab Kings,Pune Warriors,167,Pune Warriors,runs,22.0,120
+548314,2012-04-09,2012,League,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,Mumbai Indians,Sunrisers Hyderabad,139,Mumbai Indians,wickets,5.0,120
+548315,2012-04-10,2012,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Kolkata Knight Riders,166,Kolkata Knight Riders,runs,42.0,120
+548316,2012-04-10,2012,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Chennai Super Kings,111,Delhi Capitals,wickets,8.0,80
+548317,2012-04-11,2012,League,Wankhede Stadium,Mumbai,Rajasthan Royals,Mumbai Indians,198,Mumbai Indians,runs,27.0,118
+548318,2012-04-12,2012,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,206,Chennai Super Kings,wickets,5.0,120
+548319,2012-04-12,2012,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Pune Warriors,116,Punjab Kings,wickets,7.0,106
+548320,2012-04-13,2012,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Rajasthan Royals,132,Kolkata Knight Riders,wickets,5.0,116
+548322,2012-04-14,2012,League,Subrata Roy Sahara Stadium,Pune,Pune Warriors,Chennai Super Kings,156,Pune Warriors,wickets,7.0,116
+548323,2012-04-15,2012,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Punjab Kings,135,Punjab Kings,runs,2.0,120
+548324,2012-04-15,2012,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Rajasthan Royals,196,Rajasthan Royals,runs,59.0,119
+548325,2012-04-16,2012,League,Wankhede Stadium,Mumbai,Delhi Capitals,Mumbai Indians,93,Delhi Capitals,wickets,7.0,89
+548326,2012-04-17,2012,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Sunrisers Hyderabad,197,Rajasthan Royals,wickets,5.0,118
+548327,2012-04-17,2012,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Pune Warriors,183,Royal Challengers Bengaluru,wickets,6.0,120
+548328,2012-04-18,2012,League,Punjab Cricket Association Stadium,Chandigarh,Kolkata Knight Riders,Punjab Kings,125,Kolkata Knight Riders,wickets,8.0,99
+548321,2012-04-19,2012,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Sunrisers Hyderabad,158,Delhi Capitals,wickets,5.0,115
+548330,2012-04-19,2012,League,MA Chidambaram Stadium,Chennai,Pune Warriors,Chennai Super Kings,165,Chennai Super Kings,runs,13.0,120
+548331,2012-04-20,2012,League,Punjab Cricket Association Stadium,Chandigarh,Royal Challengers Bengaluru,Punjab Kings,164,Royal Challengers Bengaluru,wickets,5.0,117
+548332,2012-04-21,2012,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Rajasthan Royals,147,Chennai Super Kings,wickets,7.0,120
+548333,2012-04-21,2012,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Pune Warriors,193,Pune Warriors,runs,20.0,120
+548334,2012-04-22,2012,League,Wankhede Stadium,Mumbai,Punjab Kings,Mumbai Indians,164,Punjab Kings,wickets,6.0,117
+548335,2012-04-22,2012,League,Barabati Stadium,Cuttack,Kolkata Knight Riders,Sunrisers Hyderabad,127,Kolkata Knight Riders,wickets,5.0,114
+548336,2012-04-23,2012,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Royal Challengers Bengaluru,190,Royal Challengers Bengaluru,runs,46.0,120
+548337,2012-04-24,2012,League,Subrata Roy Sahara Stadium,Pune,Delhi Capitals,Pune Warriors,147,Delhi Capitals,wickets,8.0,96
+548339,2012-04-25,2012,League,Punjab Cricket Association Stadium,Chandigarh,Mumbai Indians,Punjab Kings,169,Mumbai Indians,wickets,4.0,119
+548341,2012-04-26,2012,League,Subrata Roy Sahara Stadium,Pune,Pune Warriors,Sunrisers Hyderabad,178,Sunrisers Hyderabad,runs,18.0,120
+548342,2012-04-27,2012,League,Feroz Shah Kotla,Delhi,Mumbai Indians,Delhi Capitals,208,Delhi Capitals,runs,37.0,120
+548343,2012-04-28,2012,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Punjab Kings,157,Punjab Kings,runs,7.0,120
+548344,2012-04-28,2012,League,Eden Gardens,Kolkata,Royal Challengers Bengaluru,Kolkata Knight Riders,191,Kolkata Knight Riders,runs,47.0,120
+548345,2012-04-29,2012,League,Feroz Shah Kotla,Delhi,Rajasthan Royals,Delhi Capitals,153,Delhi Capitals,runs,1.0,120
+548346,2012-04-29,2012,League,Wankhede Stadium,Mumbai,Mumbai Indians,Sunrisers Hyderabad,101,Mumbai Indians,wickets,5.0,109
+548347,2012-04-30,2012,League,MA Chidambaram Stadium,Chennai,Kolkata Knight Riders,Chennai Super Kings,140,Kolkata Knight Riders,wickets,5.0,118
+548348,2012-05-01,2012,League,Barabati Stadium,Cuttack,Pune Warriors,Sunrisers Hyderabad,187,Sunrisers Hyderabad,runs,13.0,120
+548349,2012-05-01,2012,League,Sawai Mansingh Stadium,Jaipur,Delhi Capitals,Rajasthan Royals,142,Delhi Capitals,wickets,6.0,92
+548350,2012-05-02,2012,League,M Chinnaswamy Stadium,Bengaluru,Punjab Kings,Royal Challengers Bengaluru,159,Punjab Kings,wickets,4.0,119
+548351,2012-05-03,2012,League,Subrata Roy Sahara Stadium,Pune,Pune Warriors,Mumbai Indians,121,Mumbai Indians,runs,1.0,120
+548352,2012-05-04,2012,League,MA Chidambaram Stadium,Chennai,Sunrisers Hyderabad,Chennai Super Kings,161,Chennai Super Kings,runs,10.0,120
+548353,2012-05-05,2012,League,Eden Gardens,Kolkata,Pune Warriors,Kolkata Knight Riders,151,Kolkata Knight Riders,runs,7.0,120
+548354,2012-05-05,2012,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Rajasthan Royals,178,Rajasthan Royals,runs,43.0,120
+548355,2012-05-06,2012,League,Wankhede Stadium,Mumbai,Mumbai Indians,Chennai Super Kings,174,Mumbai Indians,wickets,2.0,120
+548356,2012-05-06,2012,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Sunrisers Hyderabad,182,Royal Challengers Bengaluru,wickets,5.0,113
+548357,2012-05-07,2012,League,Feroz Shah Kotla,Delhi,Kolkata Knight Riders,Delhi Capitals,154,Kolkata Knight Riders,wickets,6.0,112
+548358,2012-05-08,2012,League,Subrata Roy Sahara Stadium,Pune,Rajasthan Royals,Pune Warriors,126,Rajasthan Royals,wickets,7.0,98
+548359,2012-05-08,2012,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Punjab Kings,171,Punjab Kings,runs,25.0,120
+548360,2012-05-09,2012,League,Wankhede Stadium,Mumbai,Royal Challengers Bengaluru,Mumbai Indians,142,Royal Challengers Bengaluru,wickets,9.0,108
+548329,2012-05-10,2012,League,Rajiv Gandhi International Stadium,Hyderabad,Delhi Capitals,Sunrisers Hyderabad,188,Delhi Capitals,wickets,9.0,100
+548361,2012-05-10,2012,League,Sawai Mansingh Stadium,Jaipur,Chennai Super Kings,Rajasthan Royals,127,Chennai Super Kings,wickets,4.0,109
+548362,2012-05-11,2012,League,Subrata Roy Sahara Stadium,Pune,Pune Warriors,Royal Challengers Bengaluru,174,Royal Challengers Bengaluru,runs,35.0,120
+548363,2012-05-12,2012,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Mumbai Indians,183,Mumbai Indians,runs,27.0,120
+548364,2012-05-12,2012,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Delhi Capitals,115,Chennai Super Kings,wickets,9.0,92
+548365,2012-05-13,2012,League,Sawai Mansingh Stadium,Jaipur,Pune Warriors,Rajasthan Royals,171,Rajasthan Royals,runs,45.0,120
+548366,2012-05-13,2012,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Sunrisers Hyderabad,191,Punjab Kings,wickets,4.0,120
+548367,2012-05-14,2012,League,M Chinnaswamy Stadium,Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,172,Mumbai Indians,wickets,5.0,118
+548368,2012-05-14,2012,League,Eden Gardens,Kolkata,Chennai Super Kings,Kolkata Knight Riders,159,Chennai Super Kings,wickets,5.0,120
+548369,2012-05-15,2012,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Punjab Kings,137,Delhi Capitals,wickets,5.0,114
+548370,2012-05-16,2012,League,Wankhede Stadium,Mumbai,Mumbai Indians,Kolkata Knight Riders,141,Kolkata Knight Riders,runs,32.0,115
+548371,2012-05-17,2012,League,Himachal Pradesh Cricket Association Stadium,Dharamsala,Punjab Kings,Chennai Super Kings,121,Punjab Kings,wickets,6.0,99
+548372,2012-05-17,2012,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Royal Challengers Bengaluru,216,Royal Challengers Bengaluru,runs,21.0,120
+548373,2012-05-18,2012,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,127,Sunrisers Hyderabad,wickets,5.0,112
+548374,2012-05-19,2012,League,Himachal Pradesh Cricket Association Stadium,Dharamsala,Delhi Capitals,Punjab Kings,142,Delhi Capitals,wickets,6.0,110
+548375,2012-05-19,2012,League,Subrata Roy Sahara Stadium,Pune,Pune Warriors,Kolkata Knight Riders,137,Kolkata Knight Riders,runs,34.0,120
+548376,2012-05-20,2012,League,Rajiv Gandhi International Stadium,Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,133,Sunrisers Hyderabad,runs,9.0,120
+548377,2012-05-20,2012,League,Sawai Mansingh Stadium,Jaipur,Mumbai Indians,Rajasthan Royals,163,Mumbai Indians,wickets,10.0,108
+548378,2012-05-22,2012,Qualifier 1,Subrata Roy Sahara Stadium,Pune,Delhi Capitals,Kolkata Knight Riders,163,Kolkata Knight Riders,runs,18.0,120
+548379,2012-05-23,2012,Elimination Final,M Chinnaswamy Stadium,Bengaluru,Mumbai Indians,Chennai Super Kings,188,Chennai Super Kings,runs,38.0,120
+548380,2012-05-25,2012,Qualifier 2,MA Chidambaram Stadium,Chennai,Delhi Capitals,Chennai Super Kings,223,Chennai Super Kings,runs,86.0,101
+548381,2012-05-27,2012,Final,MA Chidambaram Stadium,Chennai,Kolkata Knight Riders,Chennai Super Kings,191,Kolkata Knight Riders,wickets,5.0,118
+597998,2013-04-03,2013,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Delhi Capitals,129,Kolkata Knight Riders,wickets,6.0,112
+597999,2013-04-04,2013,League,M Chinnaswamy Stadium,Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,157,Royal Challengers Bengaluru,runs,2.0,120
+598000,2013-04-05,2013,League,Rajiv Gandhi International Stadium,Hyderabad,Pune Warriors,Sunrisers Hyderabad,127,Sunrisers Hyderabad,runs,22.0,113
+598001,2013-04-06,2013,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Rajasthan Royals,166,Rajasthan Royals,runs,5.0,120
+598002,2013-04-06,2013,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Mumbai Indians,149,Mumbai Indians,runs,9.0,120
+598003,2013-04-07,2013,League,Subrata Roy Sahara Stadium,Pune,Punjab Kings,Pune Warriors,100,Punjab Kings,wickets,8.0,74
+598005,2013-04-08,2013,League,Sawai Mansingh Stadium,Jaipur,Kolkata Knight Riders,Rajasthan Royals,145,Rajasthan Royals,runs,19.0,114
+598006,2013-04-09,2013,League,Wankhede Stadium,Mumbai,Delhi Capitals,Mumbai Indians,210,Mumbai Indians,runs,44.0,120
+598048,2013-04-09,2013,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Sunrisers Hyderabad,162,Royal Challengers Bengaluru,wickets,7.0,106
+598007,2013-04-10,2013,League,Punjab Cricket Association Stadium,Chandigarh,Chennai Super Kings,Punjab Kings,139,Chennai Super Kings,wickets,10.0,104
+598008,2013-04-11,2013,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Kolkata Knight Riders,155,Royal Challengers Bengaluru,wickets,8.0,105
+598009,2013-04-11,2013,League,Subrata Roy Sahara Stadium,Pune,Pune Warriors,Rajasthan Royals,146,Pune Warriors,wickets,7.0,112
+598010,2013-04-12,2013,League,Feroz Shah Kotla,Delhi,Sunrisers Hyderabad,Delhi Capitals,115,Sunrisers Hyderabad,wickets,3.0,116
+598011,2013-04-13,2013,League,Wankhede Stadium,Mumbai,Pune Warriors,Mumbai Indians,184,Mumbai Indians,runs,41.0,120
+598012,2013-04-13,2013,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,166,Chennai Super Kings,wickets,4.0,119
+598013,2013-04-14,2013,League,Eden Gardens,Kolkata,Sunrisers Hyderabad,Kolkata Knight Riders,181,Kolkata Knight Riders,runs,48.0,120
+598014,2013-04-14,2013,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Punjab Kings,125,Rajasthan Royals,wickets,6.0,116
+598015,2013-04-15,2013,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Pune Warriors,160,Pune Warriors,runs,24.0,120
+598016,2013-04-16,2013,League,Punjab Cricket Association Stadium,Chandigarh,Kolkata Knight Riders,Punjab Kings,158,Punjab Kings,runs,4.0,120
+598018,2013-04-17,2013,League,Maharashtra Cricket Association Stadium,Pune,Pune Warriors,Sunrisers Hyderabad,120,Sunrisers Hyderabad,runs,11.0,114
+598019,2013-04-17,2013,League,Sawai Mansingh Stadium,Jaipur,Mumbai Indians,Rajasthan Royals,180,Rajasthan Royals,runs,87.0,110
+598020,2013-04-18,2013,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Chennai Super Kings,170,Chennai Super Kings,runs,86.0,105
+598021,2013-04-19,2013,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Punjab Kings,124,Sunrisers Hyderabad,wickets,5.0,113
+598022,2013-04-20,2013,League,Eden Gardens,Kolkata,Chennai Super Kings,Kolkata Knight Riders,120,Chennai Super Kings,wickets,4.0,115
+598023,2013-04-20,2013,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Rajasthan Royals,118,Royal Challengers Bengaluru,wickets,7.0,107
+598024,2013-04-21,2013,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Mumbai Indians,162,Delhi Capitals,wickets,9.0,102
+598025,2013-04-21,2013,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Pune Warriors,186,Punjab Kings,wickets,7.0,119
+598026,2013-04-22,2013,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Rajasthan Royals,186,Chennai Super Kings,wickets,5.0,119
+598027,2013-04-23,2013,League,M Chinnaswamy Stadium,Bengaluru,Pune Warriors,Royal Challengers Bengaluru,264,Royal Challengers Bengaluru,runs,130.0,120
+598059,2013-04-23,2013,League,Feroz Shah Kotla,Delhi,Punjab Kings,Delhi Capitals,121,Punjab Kings,wickets,5.0,102
+598029,2013-04-24,2013,League,Eden Gardens,Kolkata,Mumbai Indians,Kolkata Knight Riders,160,Mumbai Indians,wickets,5.0,119
+598030,2013-04-25,2013,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Sunrisers Hyderabad,160,Chennai Super Kings,wickets,5.0,118
+598031,2013-04-26,2013,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Punjab Kings,150,Kolkata Knight Riders,wickets,6.0,110
+598032,2013-04-27,2013,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Sunrisers Hyderabad,145,Rajasthan Royals,wickets,8.0,107
+598033,2013-04-27,2013,League,Wankhede Stadium,Mumbai,Royal Challengers Bengaluru,Mumbai Indians,195,Mumbai Indians,runs,58.0,120
+598034,2013-04-28,2013,League,MA Chidambaram Stadium,Chennai,Kolkata Knight Riders,Chennai Super Kings,201,Chennai Super Kings,runs,14.0,120
+598035,2013-04-28,2013,League,Shaheed Veer Narayan Singh International Stadium,Raipur,Pune Warriors,Delhi Capitals,165,Delhi Capitals,runs,15.0,120
+598036,2013-04-29,2013,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Royal Challengers Bengaluru,172,Rajasthan Royals,wickets,4.0,119
+598037,2013-04-29,2013,League,Wankhede Stadium,Mumbai,Punjab Kings,Mumbai Indians,175,Mumbai Indians,runs,4.0,120
+598038,2013-04-30,2013,League,Subrata Roy Sahara Stadium,Pune,Pune Warriors,Chennai Super Kings,165,Chennai Super Kings,runs,37.0,120
+598039,2013-05-01,2013,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,130,Sunrisers Hyderabad,wickets,7.0,108
+598040,2013-05-01,2013,League,Shaheed Veer Narayan Singh International Stadium,Raipur,Delhi Capitals,Kolkata Knight Riders,137,Delhi Capitals,wickets,7.0,107
+598041,2013-05-02,2013,League,MA Chidambaram Stadium,Chennai,Punjab Kings,Chennai Super Kings,187,Chennai Super Kings,runs,15.0,120
+598042,2013-05-02,2013,League,Subrata Roy Sahara Stadium,Pune,Pune Warriors,Royal Challengers Bengaluru,188,Royal Challengers Bengaluru,runs,17.0,120
+598043,2013-05-03,2013,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Rajasthan Royals,133,Kolkata Knight Riders,wickets,8.0,104
+598044,2013-05-04,2013,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Delhi Capitals,81,Sunrisers Hyderabad,wickets,6.0,83
+598046,2013-05-05,2013,League,Wankhede Stadium,Mumbai,Chennai Super Kings,Mumbai Indians,140,Mumbai Indians,runs,60.0,92
+598047,2013-05-05,2013,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Pune Warriors,179,Rajasthan Royals,wickets,5.0,119
+598064,2013-05-06,2013,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Royal Challengers Bengaluru,191,Punjab Kings,wickets,6.0,108
+598049,2013-05-07,2013,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Delhi Capitals,155,Rajasthan Royals,wickets,9.0,107
+598050,2013-05-07,2013,League,Wankhede Stadium,Mumbai,Kolkata Knight Riders,Mumbai Indians,171,Mumbai Indians,runs,65.0,110
+598051,2013-05-08,2013,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Chennai Super Kings,224,Chennai Super Kings,runs,77.0,120
+598052,2013-05-09,2013,League,Punjab Cricket Association Stadium,Chandigarh,Rajasthan Royals,Punjab Kings,146,Rajasthan Royals,wickets,8.0,114
+598053,2013-05-09,2013,League,Subrata Roy Sahara Stadium,Pune,Pune Warriors,Kolkata Knight Riders,153,Kolkata Knight Riders,runs,46.0,117
+598054,2013-05-10,2013,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Royal Challengers Bengaluru,184,Royal Challengers Bengaluru,runs,4.0,120
+598055,2013-05-11,2013,League,Subrata Roy Sahara Stadium,Pune,Mumbai Indians,Pune Warriors,113,Mumbai Indians,wickets,5.0,113
+598056,2013-05-11,2013,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Sunrisers Hyderabad,151,Sunrisers Hyderabad,runs,30.0,120
+598057,2013-05-12,2013,League,JSCA International Stadium Complex,Ranchi,Kolkata Knight Riders,Royal Challengers Bengaluru,116,Kolkata Knight Riders,wickets,5.0,116
+598058,2013-05-12,2013,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Chennai Super Kings,142,Rajasthan Royals,wickets,5.0,103
+598060,2013-05-13,2013,League,Wankhede Stadium,Mumbai,Mumbai Indians,Sunrisers Hyderabad,179,Mumbai Indians,wickets,7.0,117
+598045,2013-05-14,2013,League,M Chinnaswamy Stadium,Bengaluru,Punjab Kings,Royal Challengers Bengaluru,175,Punjab Kings,wickets,7.0,109
+598062,2013-05-14,2013,League,MA Chidambaram Stadium,Chennai,Delhi Capitals,Chennai Super Kings,169,Chennai Super Kings,runs,33.0,120
+598061,2013-05-15,2013,League,JSCA International Stadium Complex,Ranchi,Kolkata Knight Riders,Pune Warriors,171,Pune Warriors,runs,7.0,120
+598063,2013-05-15,2013,League,Wankhede Stadium,Mumbai,Rajasthan Royals,Mumbai Indians,167,Mumbai Indians,runs,14.0,120
+598028,2013-05-16,2013,League,Himachal Pradesh Cricket Association Stadium,Dharamsala,Delhi Capitals,Punjab Kings,172,Punjab Kings,runs,7.0,120
+598065,2013-05-17,2013,League,Rajiv Gandhi International Stadium,Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,137,Sunrisers Hyderabad,runs,23.0,120
+598066,2013-05-18,2013,League,Himachal Pradesh Cricket Association Stadium,Dharamsala,Mumbai Indians,Punjab Kings,184,Punjab Kings,runs,50.0,115
+598068,2013-05-18,2013,League,M Chinnaswamy Stadium,Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,107,Royal Challengers Bengaluru,runs,24.0,48
+598067,2013-05-19,2013,League,Subrata Roy Sahara Stadium,Pune,Delhi Capitals,Pune Warriors,173,Pune Warriors,runs,38.0,120
+598069,2013-05-19,2013,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Kolkata Knight Riders,131,Sunrisers Hyderabad,wickets,5.0,113
+598070,2013-05-21,2013,Qualifier 1,Feroz Shah Kotla,Delhi,Mumbai Indians,Chennai Super Kings,193,Chennai Super Kings,runs,48.0,112
+598071,2013-05-22,2013,Eliminator,Feroz Shah Kotla,Delhi,Rajasthan Royals,Sunrisers Hyderabad,133,Rajasthan Royals,wickets,4.0,116
+598072,2013-05-24,2013,Qualifier 2,Eden Gardens,Kolkata,Mumbai Indians,Rajasthan Royals,166,Mumbai Indians,wickets,4.0,119
+598073,2013-05-26,2013,Final,Eden Gardens,Kolkata,Chennai Super Kings,Mumbai Indians,149,Mumbai Indians,runs,23.0,120
+729279,2014-04-16,2014,League,Sheikh Zayed Stadium,Abu Dhabi,Mumbai Indians,Kolkata Knight Riders,164,Kolkata Knight Riders,runs,41.0,120
+729281,2014-04-17,2014,League,Sharjah Cricket Stadium,Sharjah,Royal Challengers Bengaluru,Delhi Capitals,146,Royal Challengers Bengaluru,wickets,8.0,100
+729283,2014-04-18,2014,League,Sheikh Zayed Stadium,Abu Dhabi,Punjab Kings,Chennai Super Kings,206,Punjab Kings,wickets,6.0,113
+729285,2014-04-18,2014,League,Sheikh Zayed Stadium,Abu Dhabi,Rajasthan Royals,Sunrisers Hyderabad,134,Rajasthan Royals,wickets,4.0,117
+729287,2014-04-19,2014,League,Dubai International Cricket Stadium,Dubai,Royal Challengers Bengaluru,Mumbai Indians,116,Royal Challengers Bengaluru,wickets,7.0,105
+729289,2014-04-19,2014,League,Dubai International Cricket Stadium,Dubai,Delhi Capitals,Kolkata Knight Riders,167,Delhi Capitals,wickets,4.0,117
+729291,2014-04-20,2014,League,Sharjah Cricket Stadium,Sharjah,Punjab Kings,Rajasthan Royals,192,Punjab Kings,wickets,7.0,112
+729293,2014-04-21,2014,League,Sheikh Zayed Stadium,Abu Dhabi,Delhi Capitals,Chennai Super Kings,178,Chennai Super Kings,runs,93.0,94
+729295,2014-04-22,2014,League,Sharjah Cricket Stadium,Sharjah,Sunrisers Hyderabad,Punjab Kings,194,Punjab Kings,runs,72.0,116
+729297,2014-04-23,2014,League,Dubai International Cricket Stadium,Dubai,Rajasthan Royals,Chennai Super Kings,141,Chennai Super Kings,runs,7.0,119
+729299,2014-04-24,2014,League,Sharjah Cricket Stadium,Sharjah,Royal Challengers Bengaluru,Kolkata Knight Riders,151,Kolkata Knight Riders,runs,2.0,120
+729301,2014-04-25,2014,League,Dubai International Cricket Stadium,Dubai,Delhi Capitals,Sunrisers Hyderabad,185,Sunrisers Hyderabad,runs,4.0,120
+729303,2014-04-25,2014,League,Dubai International Cricket Stadium,Dubai,Chennai Super Kings,Mumbai Indians,142,Chennai Super Kings,wickets,7.0,114
+729305,2014-04-26,2014,League,Sheikh Zayed Stadium,Abu Dhabi,Rajasthan Royals,Royal Challengers Bengaluru,71,Rajasthan Royals,wickets,6.0,78
+729307,2014-04-26,2014,League,Sheikh Zayed Stadium,Abu Dhabi,Kolkata Knight Riders,Punjab Kings,133,Punjab Kings,runs,23.0,110
+729309,2014-04-27,2014,League,Sharjah Cricket Stadium,Sharjah,Delhi Capitals,Mumbai Indians,126,Delhi Capitals,wickets,6.0,114
+729311,2014-04-27,2014,League,Sharjah Cricket Stadium,Sharjah,Chennai Super Kings,Sunrisers Hyderabad,146,Chennai Super Kings,wickets,5.0,117
+729313,2014-04-28,2014,League,Dubai International Cricket Stadium,Dubai,Punjab Kings,Royal Challengers Bengaluru,125,Punjab Kings,wickets,5.0,113
+729317,2014-04-30,2014,League,Dubai International Cricket Stadium,Dubai,Mumbai Indians,Sunrisers Hyderabad,173,Sunrisers Hyderabad,runs,15.0,120
+733971,2014-05-02,2014,League,JSCA International Stadium Complex,Ranchi,Kolkata Knight Riders,Chennai Super Kings,149,Chennai Super Kings,runs,34.0,102
+733973,2014-05-03,2014,League,Wankhede Stadium,Mumbai,Mumbai Indians,Punjab Kings,169,Mumbai Indians,wickets,5.0,115
+733975,2014-05-03,2014,League,Feroz Shah Kotla,Delhi,Rajasthan Royals,Delhi Capitals,153,Rajasthan Royals,wickets,7.0,111
+733977,2014-05-04,2014,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Sunrisers Hyderabad,156,Royal Challengers Bengaluru,wickets,4.0,119
+733979,2014-05-05,2014,League,Sardar Patel Stadium,Ahmedabad,Kolkata Knight Riders,Rajasthan Royals,171,Rajasthan Royals,runs,10.0,120
+733981,2014-05-05,2014,League,Feroz Shah Kotla,Delhi,Chennai Super Kings,Delhi Capitals,179,Chennai Super Kings,wickets,8.0,118
+733983,2014-05-06,2014,League,Wankhede Stadium,Mumbai,Royal Challengers Bengaluru,Mumbai Indians,188,Mumbai Indians,runs,19.0,120
+733985,2014-05-07,2014,League,Feroz Shah Kotla,Delhi,Kolkata Knight Riders,Delhi Capitals,161,Kolkata Knight Riders,wickets,8.0,110
+733987,2014-05-07,2014,League,Barabati Stadium,Cuttack,Chennai Super Kings,Punjab Kings,232,Punjab Kings,runs,44.0,120
+733989,2014-05-08,2014,League,Sardar Patel Stadium,Ahmedabad,Rajasthan Royals,Sunrisers Hyderabad,135,Sunrisers Hyderabad,runs,32.0,119
+733991,2014-05-09,2014,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Punjab Kings,199,Punjab Kings,runs,32.0,120
+733995,2014-05-10,2014,League,Wankhede Stadium,Mumbai,Chennai Super Kings,Mumbai Indians,158,Chennai Super Kings,wickets,4.0,117
+733997,2014-05-11,2014,League,Barabati Stadium,Cuttack,Kolkata Knight Riders,Punjab Kings,150,Kolkata Knight Riders,wickets,9.0,108
+733999,2014-05-11,2014,League,M Chinnaswamy Stadium,Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,191,Rajasthan Royals,wickets,5.0,113
+734001,2014-05-12,2014,League,Rajiv Gandhi International Stadium,Hyderabad,Mumbai Indians,Sunrisers Hyderabad,158,Mumbai Indians,wickets,7.0,112
+734003,2014-05-13,2014,League,JSCA International Stadium Complex,Ranchi,Chennai Super Kings,Rajasthan Royals,149,Chennai Super Kings,wickets,5.0,118
+734005,2014-05-13,2014,League,M Chinnaswamy Stadium,Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,187,Royal Challengers Bengaluru,runs,16.0,120
+734007,2014-05-14,2014,League,Rajiv Gandhi International Stadium,Hyderabad,Punjab Kings,Sunrisers Hyderabad,206,Punjab Kings,wickets,6.0,112
+734009,2014-05-14,2014,League,Barabati Stadium,Cuttack,Kolkata Knight Riders,Mumbai Indians,142,Kolkata Knight Riders,wickets,6.0,112
+734011,2014-05-15,2014,League,Sardar Patel Stadium,Ahmedabad,Delhi Capitals,Rajasthan Royals,202,Rajasthan Royals,runs,62.0,120
+734013,2014-05-18,2014,League,JSCA International Stadium Complex,Ranchi,Royal Challengers Bengaluru,Chennai Super Kings,139,Royal Challengers Bengaluru,wickets,5.0,119
+734015,2014-05-18,2014,League,Rajiv Gandhi International Stadium,Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,143,Kolkata Knight Riders,wickets,7.0,118
+734017,2014-05-19,2014,League,Sardar Patel Stadium,Ahmedabad,Rajasthan Royals,Mumbai Indians,179,Mumbai Indians,runs,25.0,120
+734019,2014-05-19,2014,League,Feroz Shah Kotla,Delhi,Punjab Kings,Delhi Capitals,165,Punjab Kings,wickets,4.0,118
+734021,2014-05-20,2014,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Royal Challengers Bengaluru,161,Sunrisers Hyderabad,wickets,7.0,118
+734023,2014-05-20,2014,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Chennai Super Kings,155,Kolkata Knight Riders,wickets,8.0,108
+734025,2014-05-21,2014,League,Punjab Cricket Association Stadium,Chandigarh,Mumbai Indians,Punjab Kings,157,Mumbai Indians,wickets,7.0,114
+734027,2014-05-22,2014,League,Eden Gardens,Kolkata,Royal Challengers Bengaluru,Kolkata Knight Riders,196,Kolkata Knight Riders,runs,30.0,120
+734029,2014-05-22,2014,League,JSCA International Stadium Complex,Ranchi,Sunrisers Hyderabad,Chennai Super Kings,186,Sunrisers Hyderabad,wickets,6.0,118
+734031,2014-05-23,2014,League,Wankhede Stadium,Mumbai,Delhi Capitals,Mumbai Indians,174,Mumbai Indians,runs,15.0,120
+734033,2014-05-23,2014,League,Punjab Cricket Association Stadium,Chandigarh,Rajasthan Royals,Punjab Kings,180,Punjab Kings,runs,16.0,120
+734035,2014-05-24,2014,League,M Chinnaswamy Stadium,Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,155,Chennai Super Kings,wickets,8.0,106
+734037,2014-05-24,2014,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Sunrisers Hyderabad,161,Kolkata Knight Riders,wickets,4.0,86
+734039,2014-05-25,2014,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Delhi Capitals,116,Punjab Kings,wickets,7.0,83
+734041,2014-05-25,2014,League,Wankhede Stadium,Mumbai,Mumbai Indians,Rajasthan Royals,190,Mumbai Indians,wickets,5.0,88
+734043,2014-05-27,2014,Qualifier 1,Eden Gardens,Kolkata,Punjab Kings,Kolkata Knight Riders,164,Kolkata Knight Riders,runs,28.0,120
+734045,2014-05-28,2014,Eliminator,Brabourne Stadium,Mumbai,Chennai Super Kings,Mumbai Indians,174,Chennai Super Kings,wickets,7.0,112
+734047,2014-05-30,2014,Qualifier 2,Wankhede Stadium,Mumbai,Chennai Super Kings,Punjab Kings,227,Punjab Kings,runs,24.0,120
+734049,2014-06-01,2014,Final,M Chinnaswamy Stadium,Bengaluru,Kolkata Knight Riders,Punjab Kings,200,Kolkata Knight Riders,wickets,3.0,117
+829705,2015-04-08,2015,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Mumbai Indians,169,Kolkata Knight Riders,wickets,7.0,111
+829707,2015-04-09,2015,League,MA Chidambaram Stadium,Chennai,Delhi Capitals,Chennai Super Kings,151,Chennai Super Kings,runs,1.0,120
+829709,2015-04-10,2015,League,Maharashtra Cricket Association Stadium,Pune,Punjab Kings,Rajasthan Royals,163,Rajasthan Royals,runs,26.0,120
+829711,2015-04-11,2015,League,MA Chidambaram Stadium,Chennai,Sunrisers Hyderabad,Chennai Super Kings,210,Chennai Super Kings,runs,45.0,120
+829713,2015-04-11,2015,League,Eden Gardens,Kolkata,Royal Challengers Bengaluru,Kolkata Knight Riders,178,Royal Challengers Bengaluru,wickets,3.0,114
+829715,2015-04-12,2015,League,Feroz Shah Kotla,Delhi,Rajasthan Royals,Delhi Capitals,185,Rajasthan Royals,wickets,3.0,120
+829717,2015-04-12,2015,League,Wankhede Stadium,Mumbai,Mumbai Indians,Punjab Kings,178,Punjab Kings,runs,18.0,120
+829719,2015-04-13,2015,League,M Chinnaswamy Stadium,Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,167,Sunrisers Hyderabad,wickets,8.0,104
+829721,2015-04-14,2015,League,Sardar Patel Stadium,Ahmedabad,Rajasthan Royals,Mumbai Indians,165,Rajasthan Royals,wickets,7.0,115
+829725,2015-04-15,2015,League,Maharashtra Cricket Association Stadium,Pune,Delhi Capitals,Punjab Kings,166,Delhi Capitals,wickets,5.0,119
+829727,2015-04-16,2015,League,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,Rajasthan Royals,Sunrisers Hyderabad,128,Rajasthan Royals,wickets,6.0,120
+829729,2015-04-17,2015,League,Wankhede Stadium,Mumbai,Chennai Super Kings,Mumbai Indians,184,Chennai Super Kings,wickets,6.0,100
+829731,2015-04-18,2015,League,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,Sunrisers Hyderabad,Delhi Capitals,168,Delhi Capitals,runs,4.0,120
+829733,2015-04-18,2015,League,Maharashtra Cricket Association Stadium,Pune,Kolkata Knight Riders,Punjab Kings,156,Kolkata Knight Riders,wickets,4.0,107
+829735,2015-04-19,2015,League,Sardar Patel Stadium,Ahmedabad,Rajasthan Royals,Chennai Super Kings,157,Rajasthan Royals,wickets,8.0,110
+829737,2015-04-19,2015,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Mumbai Indians,210,Mumbai Indians,runs,18.0,120
+829739,2015-04-20,2015,League,Feroz Shah Kotla,Delhi,Kolkata Knight Riders,Delhi Capitals,147,Kolkata Knight Riders,wickets,6.0,109
+829745,2015-04-22,2015,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,182,Chennai Super Kings,runs,27.0,120
+829747,2015-04-23,2015,League,Feroz Shah Kotla,Delhi,Mumbai Indians,Delhi Capitals,191,Delhi Capitals,runs,37.0,120
+829749,2015-04-24,2015,League,Sardar Patel Stadium,Ahmedabad,Royal Challengers Bengaluru,Rajasthan Royals,131,Royal Challengers Bengaluru,wickets,9.0,97
+829751,2015-04-25,2015,League,Wankhede Stadium,Mumbai,Sunrisers Hyderabad,Mumbai Indians,158,Mumbai Indians,runs,20.0,120
+829753,2015-04-25,2015,League,MA Chidambaram Stadium,Chennai,Punjab Kings,Chennai Super Kings,193,Chennai Super Kings,runs,97.0,120
+829757,2015-04-26,2015,League,Feroz Shah Kotla,Delhi,Royal Challengers Bengaluru,Delhi Capitals,96,Royal Challengers Bengaluru,wickets,10.0,63
+829759,2015-04-27,2015,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Sunrisers Hyderabad,151,Sunrisers Hyderabad,runs,20.0,120
+829765,2015-04-28,2015,League,MA Chidambaram Stadium,Chennai,Kolkata Knight Riders,Chennai Super Kings,135,Chennai Super Kings,runs,2.0,120
+829723,2015-04-30,2015,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Chennai Super Kings,166,Kolkata Knight Riders,wickets,7.0,119
+829767,2015-05-01,2015,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Punjab Kings,119,Delhi Capitals,wickets,9.0,83
+829769,2015-05-01,2015,League,Wankhede Stadium,Mumbai,Rajasthan Royals,Mumbai Indians,188,Mumbai Indians,runs,8.0,120
+829771,2015-05-02,2015,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Kolkata Knight Riders,112,Royal Challengers Bengaluru,wickets,7.0,58
+829773,2015-05-02,2015,League,Rajiv Gandhi International Stadium,Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,193,Sunrisers Hyderabad,runs,22.0,120
+829775,2015-05-03,2015,League,Punjab Cricket Association Stadium,Chandigarh,Punjab Kings,Mumbai Indians,173,Mumbai Indians,runs,23.0,120
+829777,2015-05-03,2015,League,Brabourne Stadium,Mumbai,Delhi Capitals,Rajasthan Royals,190,Rajasthan Royals,runs,14.0,120
+829779,2015-05-04,2015,League,MA Chidambaram Stadium,Chennai,Royal Challengers Bengaluru,Chennai Super Kings,149,Chennai Super Kings,runs,24.0,118
+829781,2015-05-04,2015,League,Eden Gardens,Kolkata,Sunrisers Hyderabad,Kolkata Knight Riders,168,Kolkata Knight Riders,runs,35.0,120
+829783,2015-05-05,2015,League,Wankhede Stadium,Mumbai,Mumbai Indians,Delhi Capitals,153,Mumbai Indians,wickets,5.0,117
+829785,2015-05-06,2015,League,M Chinnaswamy Stadium,Bengaluru,Punjab Kings,Royal Challengers Bengaluru,227,Royal Challengers Bengaluru,runs,138.0,82
+829761,2015-05-07,2015,League,Eden Gardens,Kolkata,Delhi Capitals,Kolkata Knight Riders,172,Kolkata Knight Riders,runs,13.0,120
+829787,2015-05-07,2015,League,Brabourne Stadium,Mumbai,Rajasthan Royals,Sunrisers Hyderabad,202,Sunrisers Hyderabad,runs,7.0,120
+829789,2015-05-08,2015,League,MA Chidambaram Stadium,Chennai,Mumbai Indians,Chennai Super Kings,159,Mumbai Indians,wickets,6.0,116
+829791,2015-05-09,2015,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Punjab Kings,184,Kolkata Knight Riders,wickets,1.0,119
+829793,2015-05-09,2015,League,Shaheed Veer Narayan Singh International Stadium,Raipur,Delhi Capitals,Sunrisers Hyderabad,164,Sunrisers Hyderabad,runs,6.0,120
+829795,2015-05-10,2015,League,Wankhede Stadium,Mumbai,Mumbai Indians,Royal Challengers Bengaluru,236,Royal Challengers Bengaluru,runs,39.0,120
+829797,2015-05-10,2015,League,MA Chidambaram Stadium,Chennai,Rajasthan Royals,Chennai Super Kings,158,Chennai Super Kings,runs,12.0,120
+829799,2015-05-11,2015,League,Rajiv Gandhi International Stadium,Hyderabad,Punjab Kings,Sunrisers Hyderabad,186,Sunrisers Hyderabad,runs,5.0,120
+829801,2015-05-12,2015,League,Shaheed Veer Narayan Singh International Stadium,Raipur,Delhi Capitals,Chennai Super Kings,120,Delhi Capitals,wickets,6.0,100
+829803,2015-05-13,2015,League,Punjab Cricket Association Stadium,Chandigarh,Royal Challengers Bengaluru,Punjab Kings,107,Punjab Kings,runs,22.0,60
+829805,2015-05-14,2015,League,Wankhede Stadium,Mumbai,Kolkata Knight Riders,Mumbai Indians,172,Mumbai Indians,runs,5.0,120
+829809,2015-05-16,2015,League,Punjab Cricket Association Stadium,Chandigarh,Chennai Super Kings,Punjab Kings,131,Chennai Super Kings,wickets,7.0,101
+829811,2015-05-16,2015,League,Brabourne Stadium,Mumbai,Kolkata Knight Riders,Rajasthan Royals,200,Rajasthan Royals,runs,9.0,120
+829815,2015-05-17,2015,League,Rajiv Gandhi International Stadium,Hyderabad,Mumbai Indians,Sunrisers Hyderabad,114,Mumbai Indians,wickets,9.0,83
+829817,2015-05-19,2015,Qualifier 1,Wankhede Stadium,Mumbai,Chennai Super Kings,Mumbai Indians,188,Mumbai Indians,runs,25.0,114
+829819,2015-05-20,2015,Eliminator,Maharashtra Cricket Association Stadium,Pune,Rajasthan Royals,Royal Challengers Bengaluru,181,Royal Challengers Bengaluru,runs,71.0,114
+829821,2015-05-22,2015,Qualifier 2,JSCA International Stadium Complex,Ranchi,Chennai Super Kings,Royal Challengers Bengaluru,140,Chennai Super Kings,wickets,3.0,119
+829823,2015-05-24,2015,Final,Eden Gardens,Kolkata,Chennai Super Kings,Mumbai Indians,203,Mumbai Indians,runs,41.0,120
+980901,2016-04-09,2016,League,Wankhede Stadium,Mumbai,Rising Pune Supergiant,Mumbai Indians,122,Rising Pune Supergiant,wickets,9.0,88
+980903,2016-04-10,2016,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Delhi Capitals,99,Kolkata Knight Riders,wickets,9.0,85
+980905,2016-04-11,2016,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Gujarat Lions,Punjab Kings,162,Gujarat Lions,wickets,5.0,106
+980907,2016-04-12,2016,League,M Chinnaswamy Stadium,Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,228,Royal Challengers Bengaluru,runs,45.0,120
+980909,2016-04-13,2016,League,Eden Gardens,Kolkata,Mumbai Indians,Kolkata Knight Riders,188,Mumbai Indians,wickets,6.0,115
+980911,2016-04-14,2016,League,Saurashtra Cricket Association Stadium,Rajkot,Gujarat Lions,Rising Pune Supergiant,164,Gujarat Lions,wickets,7.0,108
+980913,2016-04-15,2016,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Punjab Kings,112,Delhi Capitals,wickets,8.0,81
+980915,2016-04-16,2016,League,Rajiv Gandhi International Stadium,Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,143,Kolkata Knight Riders,wickets,8.0,110
+980917,2016-04-16,2016,League,Wankhede Stadium,Mumbai,Gujarat Lions,Mumbai Indians,144,Gujarat Lions,wickets,3.0,120
+980919,2016-04-17,2016,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Punjab Kings,Rising Pune Supergiant,153,Punjab Kings,wickets,6.0,112
+980921,2016-04-17,2016,League,M Chinnaswamy Stadium,Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,192,Delhi Capitals,wickets,7.0,115
+980923,2016-04-18,2016,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,143,Sunrisers Hyderabad,wickets,7.0,105
+980925,2016-04-19,2016,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Kolkata Knight Riders,Punjab Kings,139,Kolkata Knight Riders,wickets,6.0,103
+980927,2016-04-20,2016,League,Wankhede Stadium,Mumbai,Mumbai Indians,Royal Challengers Bengaluru,171,Mumbai Indians,wickets,6.0,108
+980929,2016-04-21,2016,League,Saurashtra Cricket Association Stadium,Rajkot,Sunrisers Hyderabad,Gujarat Lions,136,Sunrisers Hyderabad,wickets,10.0,89
+980931,2016-04-22,2016,League,Maharashtra Cricket Association Stadium,Pune,Rising Pune Supergiant,Royal Challengers Bengaluru,186,Royal Challengers Bengaluru,runs,13.0,120
+980933,2016-04-23,2016,League,Feroz Shah Kotla,Delhi,Mumbai Indians,Delhi Capitals,165,Delhi Capitals,runs,10.0,120
+980935,2016-04-23,2016,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Punjab Kings,144,Sunrisers Hyderabad,wickets,5.0,107
+980937,2016-04-24,2016,League,Saurashtra Cricket Association Stadium,Rajkot,Gujarat Lions,Royal Challengers Bengaluru,181,Gujarat Lions,wickets,6.0,117
+980939,2016-04-24,2016,League,Maharashtra Cricket Association Stadium,Pune,Kolkata Knight Riders,Rising Pune Supergiant,161,Kolkata Knight Riders,wickets,2.0,117
+980941,2016-04-25,2016,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Punjab Kings,Mumbai Indians,190,Mumbai Indians,runs,25.0,120
+980945,2016-04-27,2016,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Gujarat Lions,173,Gujarat Lions,runs,1.0,120
+980947,2016-04-28,2016,League,Wankhede Stadium,Mumbai,Mumbai Indians,Kolkata Knight Riders,175,Mumbai Indians,wickets,6.0,108
+980949,2016-04-29,2016,League,Maharashtra Cricket Association Stadium,Pune,Gujarat Lions,Rising Pune Supergiant,196,Gujarat Lions,wickets,3.0,120
+980951,2016-04-30,2016,League,Feroz Shah Kotla,Delhi,Kolkata Knight Riders,Delhi Capitals,187,Delhi Capitals,runs,27.0,111
+980953,2016-04-30,2016,League,Rajiv Gandhi International Stadium,Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,195,Sunrisers Hyderabad,runs,15.0,120
+980955,2016-05-01,2016,League,Saurashtra Cricket Association Stadium,Rajkot,Gujarat Lions,Punjab Kings,155,Punjab Kings,runs,23.0,120
+980957,2016-05-01,2016,League,Maharashtra Cricket Association Stadium,Pune,Mumbai Indians,Rising Pune Supergiant,160,Mumbai Indians,wickets,8.0,111
+980959,2016-05-02,2016,League,M Chinnaswamy Stadium,Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,186,Kolkata Knight Riders,wickets,5.0,115
+980961,2016-05-03,2016,League,Saurashtra Cricket Association Stadium,Rajkot,Delhi Capitals,Gujarat Lions,150,Delhi Capitals,wickets,8.0,104
+980963,2016-05-04,2016,League,Eden Gardens,Kolkata,Punjab Kings,Kolkata Knight Riders,165,Kolkata Knight Riders,runs,7.0,120
+980965,2016-05-05,2016,League,Feroz Shah Kotla,Delhi,Rising Pune Supergiant,Delhi Capitals,163,Rising Pune Supergiant,wickets,7.0,115
+980967,2016-05-06,2016,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Gujarat Lions,127,Sunrisers Hyderabad,wickets,5.0,114
+980969,2016-05-07,2016,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Rising Pune Supergiant,192,Royal Challengers Bengaluru,wickets,7.0,117
+980971,2016-05-07,2016,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Delhi Capitals,Punjab Kings,182,Punjab Kings,runs,9.0,120
+980973,2016-05-08,2016,League,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,Mumbai Indians,Sunrisers Hyderabad,178,Sunrisers Hyderabad,runs,85.0,99
+980975,2016-05-08,2016,League,Eden Gardens,Kolkata,Gujarat Lions,Kolkata Knight Riders,159,Gujarat Lions,wickets,5.0,108
+980977,2016-05-09,2016,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Punjab Kings,Royal Challengers Bengaluru,176,Royal Challengers Bengaluru,runs,1.0,120
+980979,2016-05-10,2016,League,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,Rising Pune Supergiant,Sunrisers Hyderabad,138,Sunrisers Hyderabad,runs,4.0,120
+980981,2016-05-11,2016,League,M Chinnaswamy Stadium,Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,152,Mumbai Indians,wickets,6.0,112
+980983,2016-05-12,2016,League,Rajiv Gandhi International Stadium,Hyderabad,Delhi Capitals,Sunrisers Hyderabad,147,Delhi Capitals,wickets,7.0,109
+980985,2016-05-13,2016,League,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,Punjab Kings,Mumbai Indians,125,Punjab Kings,wickets,7.0,102
+980987,2016-05-14,2016,League,M Chinnaswamy Stadium,Bengaluru,Gujarat Lions,Royal Challengers Bengaluru,249,Royal Challengers Bengaluru,runs,144.0,112
+980991,2016-05-15,2016,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Sunrisers Hyderabad,Punjab Kings,180,Sunrisers Hyderabad,wickets,7.0,118
+980993,2016-05-15,2016,League,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,Delhi Capitals,Mumbai Indians,207,Mumbai Indians,runs,80.0,115
+980995,2016-05-16,2016,League,Eden Gardens,Kolkata,Royal Challengers Bengaluru,Kolkata Knight Riders,184,Royal Challengers Bengaluru,wickets,9.0,112
+981001,2016-05-19,2016,League,Green Park,Kanpur,Gujarat Lions,Kolkata Knight Riders,125,Gujarat Lions,wickets,6.0,81
+981003,2016-05-20,2016,League,Shaheed Veer Narayan Singh International Stadium,Raipur,Delhi Capitals,Sunrisers Hyderabad,159,Delhi Capitals,wickets,6.0,120
+981005,2016-05-21,2016,League,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,Rising Pune Supergiant,Punjab Kings,173,Rising Pune Supergiant,wickets,4.0,120
+981007,2016-05-21,2016,League,Green Park,Kanpur,Gujarat Lions,Mumbai Indians,173,Gujarat Lions,wickets,6.0,107
+981009,2016-05-22,2016,League,Eden Gardens,Kolkata,Sunrisers Hyderabad,Kolkata Knight Riders,172,Kolkata Knight Riders,runs,22.0,120
+981011,2016-05-22,2016,League,Shaheed Veer Narayan Singh International Stadium,Raipur,Royal Challengers Bengaluru,Delhi Capitals,139,Royal Challengers Bengaluru,wickets,6.0,109
+981013,2016-05-24,2016,Qualifier 1,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Gujarat Lions,159,Royal Challengers Bengaluru,wickets,4.0,110
+981015,2016-05-25,2016,Elimination Final,Feroz Shah Kotla,Delhi,Kolkata Knight Riders,Sunrisers Hyderabad,163,Sunrisers Hyderabad,runs,22.0,120
+981017,2016-05-27,2016,Qualifier 2,Feroz Shah Kotla,Delhi,Sunrisers Hyderabad,Gujarat Lions,163,Sunrisers Hyderabad,wickets,4.0,116
+981019,2016-05-29,2016,Final,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Sunrisers Hyderabad,209,Sunrisers Hyderabad,runs,8.0,120
+1082591,2017-04-05,2017,League,Rajiv Gandhi International Stadium,Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,208,Sunrisers Hyderabad,runs,35.0,118
+1082592,2017-04-06,2017,League,Maharashtra Cricket Association Stadium,Pune,Rising Pune Supergiant,Mumbai Indians,185,Rising Pune Supergiant,wickets,7.0,119
+1082593,2017-04-07,2017,League,Saurashtra Cricket Association Stadium,Rajkot,Kolkata Knight Riders,Gujarat Lions,184,Kolkata Knight Riders,wickets,10.0,89
+1082594,2017-04-08,2017,League,Holkar Cricket Stadium,Indore,Punjab Kings,Rising Pune Supergiant,164,Punjab Kings,wickets,6.0,114
+1082595,2017-04-08,2017,League,M.Chinnaswamy Stadium,Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,158,Royal Challengers Bengaluru,runs,15.0,120
+1082596,2017-04-09,2017,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Gujarat Lions,136,Sunrisers Hyderabad,wickets,9.0,93
+1082597,2017-04-09,2017,League,Wankhede Stadium,Mumbai,Mumbai Indians,Kolkata Knight Riders,179,Mumbai Indians,wickets,4.0,119
+1082598,2017-04-10,2017,League,Holkar Cricket Stadium,Indore,Punjab Kings,Royal Challengers Bengaluru,149,Punjab Kings,wickets,8.0,87
+1082599,2017-04-11,2017,League,Maharashtra Cricket Association Stadium,Pune,Rising Pune Supergiant,Delhi Capitals,206,Delhi Capitals,runs,97.0,97
+1082600,2017-04-12,2017,League,Wankhede Stadium,Mumbai,Mumbai Indians,Sunrisers Hyderabad,159,Mumbai Indians,wickets,4.0,112
+1082601,2017-04-13,2017,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Punjab Kings,171,Kolkata Knight Riders,wickets,8.0,99
+1082602,2017-04-14,2017,League,M Chinnaswamy Stadium,Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,143,Mumbai Indians,wickets,4.0,113
+1082603,2017-04-14,2017,League,Saurashtra Cricket Association Stadium,Rajkot,Gujarat Lions,Rising Pune Supergiant,172,Gujarat Lions,wickets,7.0,108
+1082604,2017-04-15,2017,League,Eden Gardens,Kolkata,Sunrisers Hyderabad,Kolkata Knight Riders,173,Kolkata Knight Riders,runs,17.0,120
+1082605,2017-04-15,2017,League,Feroz Shah Kotla,Delhi,Punjab Kings,Delhi Capitals,189,Delhi Capitals,runs,51.0,120
+1082606,2017-04-16,2017,League,Wankhede Stadium,Mumbai,Mumbai Indians,Gujarat Lions,177,Mumbai Indians,wickets,6.0,117
+1082607,2017-04-16,2017,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Rising Pune Supergiant,162,Rising Pune Supergiant,runs,27.0,120
+1082608,2017-04-17,2017,League,Feroz Shah Kotla,Delhi,Kolkata Knight Riders,Delhi Capitals,169,Kolkata Knight Riders,wickets,4.0,119
+1082609,2017-04-17,2017,League,Rajiv Gandhi International Stadium,Hyderabad,Punjab Kings,Sunrisers Hyderabad,160,Sunrisers Hyderabad,runs,5.0,118
+1082610,2017-04-18,2017,League,Saurashtra Cricket Association Stadium,Rajkot,Gujarat Lions,Royal Challengers Bengaluru,214,Royal Challengers Bengaluru,runs,21.0,120
+1082611,2017-04-19,2017,League,Rajiv Gandhi International Stadium,Hyderabad,Delhi Capitals,Sunrisers Hyderabad,192,Sunrisers Hyderabad,runs,15.0,120
+1082612,2017-04-20,2017,League,Holkar Cricket Stadium,Indore,Mumbai Indians,Punjab Kings,199,Mumbai Indians,wickets,8.0,93
+1082613,2017-04-21,2017,League,Eden Gardens,Kolkata,Gujarat Lions,Kolkata Knight Riders,188,Gujarat Lions,wickets,4.0,110
+1082614,2017-04-22,2017,League,Wankhede Stadium,Mumbai,Delhi Capitals,Mumbai Indians,143,Mumbai Indians,runs,14.0,120
+1082615,2017-04-22,2017,League,Maharashtra Cricket Association Stadium,Pune,Rising Pune Supergiant,Sunrisers Hyderabad,177,Rising Pune Supergiant,wickets,6.0,120
+1082616,2017-04-23,2017,League,Saurashtra Cricket Association Stadium,Rajkot,Gujarat Lions,Punjab Kings,189,Punjab Kings,runs,26.0,120
+1082617,2017-04-23,2017,League,Eden Gardens,Kolkata,Royal Challengers Bengaluru,Kolkata Knight Riders,132,Kolkata Knight Riders,runs,82.0,58
+1082618,2017-04-24,2017,League,Wankhede Stadium,Mumbai,Mumbai Indians,Rising Pune Supergiant,161,Rising Pune Supergiant,runs,3.0,120
+1082620,2017-04-26,2017,League,Maharashtra Cricket Association Stadium,Pune,Kolkata Knight Riders,Rising Pune Supergiant,183,Kolkata Knight Riders,wickets,7.0,109
+1082621,2017-04-27,2017,League,M Chinnaswamy Stadium,Bengaluru,Gujarat Lions,Royal Challengers Bengaluru,135,Gujarat Lions,wickets,7.0,83
+1082622,2017-04-28,2017,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Delhi Capitals,161,Kolkata Knight Riders,wickets,7.0,98
+1082623,2017-04-28,2017,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Punjab Kings,Sunrisers Hyderabad,208,Sunrisers Hyderabad,runs,26.0,120
+1082624,2017-04-29,2017,League,Maharashtra Cricket Association Stadium,Pune,Royal Challengers Bengaluru,Rising Pune Supergiant,158,Rising Pune Supergiant,runs,61.0,120
+1082626,2017-04-30,2017,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Punjab Kings,Delhi Capitals,68,Punjab Kings,wickets,10.0,47
+1082627,2017-04-30,2017,League,Rajiv Gandhi International Stadium,Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,210,Sunrisers Hyderabad,runs,48.0,120
+1082628,2017-05-01,2017,League,Wankhede Stadium,Mumbai,Mumbai Indians,Royal Challengers Bengaluru,163,Mumbai Indians,wickets,5.0,119
+1082629,2017-05-01,2017,League,Maharashtra Cricket Association Stadium,Pune,Rising Pune Supergiant,Gujarat Lions,162,Rising Pune Supergiant,wickets,5.0,119
+1082630,2017-05-02,2017,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Sunrisers Hyderabad,186,Delhi Capitals,wickets,6.0,115
+1082631,2017-05-03,2017,League,Eden Gardens,Kolkata,Rising Pune Supergiant,Kolkata Knight Riders,156,Rising Pune Supergiant,wickets,4.0,116
+1082632,2017-05-04,2017,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Gujarat Lions,209,Delhi Capitals,wickets,7.0,105
+1082633,2017-05-05,2017,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Punjab Kings,139,Punjab Kings,runs,19.0,114
+1082634,2017-05-06,2017,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Rising Pune Supergiant,149,Rising Pune Supergiant,runs,12.0,120
+1082635,2017-05-06,2017,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Mumbai Indians,213,Mumbai Indians,runs,146.0,82
+1082636,2017-05-07,2017,League,M Chinnaswamy Stadium,Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,159,Kolkata Knight Riders,wickets,6.0,91
+1082637,2017-05-07,2017,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Gujarat Lions,Punjab Kings,190,Gujarat Lions,wickets,6.0,118
+1082638,2017-05-08,2017,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,139,Sunrisers Hyderabad,wickets,7.0,110
+1082639,2017-05-09,2017,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Kolkata Knight Riders,Punjab Kings,168,Punjab Kings,runs,14.0,120
+1082640,2017-05-10,2017,League,Green Park,Kanpur,Delhi Capitals,Gujarat Lions,196,Delhi Capitals,wickets,2.0,118
+1082641,2017-05-11,2017,League,Wankhede Stadium,Mumbai,Mumbai Indians,Punjab Kings,231,Punjab Kings,runs,7.0,120
+1082642,2017-05-12,2017,League,Feroz Shah Kotla,Delhi,Rising Pune Supergiant,Delhi Capitals,169,Delhi Capitals,runs,7.0,120
+1082643,2017-05-13,2017,League,Green Park,Kanpur,Sunrisers Hyderabad,Gujarat Lions,155,Sunrisers Hyderabad,wickets,8.0,109
+1082644,2017-05-13,2017,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Mumbai Indians,174,Mumbai Indians,runs,9.0,120
+1082645,2017-05-14,2017,League,Maharashtra Cricket Association Stadium,Pune,Rising Pune Supergiant,Punjab Kings,74,Rising Pune Supergiant,wickets,9.0,72
+1082646,2017-05-14,2017,League,Feroz Shah Kotla,Delhi,Delhi Capitals,Royal Challengers Bengaluru,162,Royal Challengers Bengaluru,runs,10.0,120
+1082647,2017-05-16,2017,Qualifier 1,Wankhede Stadium,Mumbai,Mumbai Indians,Rising Pune Supergiant,163,Rising Pune Supergiant,runs,20.0,120
+1082649,2017-05-19,2017,Qualifier 2,M Chinnaswamy Stadium,Bengaluru,Mumbai Indians,Kolkata Knight Riders,108,Mumbai Indians,wickets,6.0,87
+1082650,2017-05-21,2017,Final,Rajiv Gandhi International Stadium,Hyderabad,Rising Pune Supergiant,Mumbai Indians,130,Mumbai Indians,runs,1.0,120
+1136561,2018-04-07,2018,League,Wankhede Stadium,Mumbai,Chennai Super Kings,Mumbai Indians,166,Chennai Super Kings,wickets,1.0,119
+1136562,2018-04-08,2018,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Punjab Kings,Delhi Capitals,167,Punjab Kings,wickets,6.0,113
+1136563,2018-04-08,2018,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Royal Challengers Bengaluru,177,Kolkata Knight Riders,wickets,4.0,113
+1136564,2018-04-09,2018,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,126,Sunrisers Hyderabad,wickets,9.0,96
+1136565,2018-04-10,2018,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Kolkata Knight Riders,203,Chennai Super Kings,wickets,5.0,119
+1136567,2018-04-12,2018,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,148,Sunrisers Hyderabad,wickets,1.0,120
+1136568,2018-04-13,2018,League,M.Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Punjab Kings,156,Royal Challengers Bengaluru,wickets,4.0,117
+1136569,2018-04-14,2018,League,Wankhede Stadium,Mumbai,Delhi Capitals,Mumbai Indians,195,Delhi Capitals,wickets,7.0,120
+1136570,2018-04-14,2018,League,Eden Gardens,Kolkata,Sunrisers Hyderabad,Kolkata Knight Riders,139,Sunrisers Hyderabad,wickets,5.0,114
+1136571,2018-04-15,2018,League,M.Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Rajasthan Royals,218,Rajasthan Royals,runs,19.0,120
+1136572,2018-04-15,2018,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Chennai Super Kings,Punjab Kings,198,Punjab Kings,runs,4.0,120
+1136573,2018-04-16,2018,League,Eden Gardens,Kolkata,Delhi Capitals,Kolkata Knight Riders,201,Kolkata Knight Riders,runs,71.0,86
+1136574,2018-04-17,2018,League,Wankhede Stadium,Mumbai,Royal Challengers Bengaluru,Mumbai Indians,214,Mumbai Indians,runs,46.0,120
+1136575,2018-04-18,2018,League,Sawai Mansingh Stadium,Jaipur,Kolkata Knight Riders,Rajasthan Royals,161,Kolkata Knight Riders,wickets,7.0,113
+1136576,2018-04-19,2018,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Sunrisers Hyderabad,Punjab Kings,194,Punjab Kings,runs,15.0,120
+1136577,2018-04-20,2018,League,Maharashtra Cricket Association Stadium,Pune,Rajasthan Royals,Chennai Super Kings,205,Chennai Super Kings,runs,64.0,111
+1136579,2018-04-21,2018,League,M.Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Delhi Capitals,175,Royal Challengers Bengaluru,wickets,6.0,108
+1136580,2018-04-22,2018,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Chennai Super Kings,183,Chennai Super Kings,runs,4.0,120
+1136581,2018-04-22,2018,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Mumbai Indians,168,Rajasthan Royals,wickets,3.0,118
+1136582,2018-04-23,2018,League,Arun Jaitley Stadium,Delhi,Delhi Capitals,Punjab Kings,144,Punjab Kings,runs,4.0,120
+1136583,2018-04-24,2018,League,Wankhede Stadium,Mumbai,Mumbai Indians,Sunrisers Hyderabad,119,Sunrisers Hyderabad,runs,31.0,113
+1136584,2018-04-25,2018,League,M.Chinnaswamy Stadium,Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,206,Chennai Super Kings,wickets,5.0,118
+1136585,2018-04-26,2018,League,Rajiv Gandhi International Stadium,Hyderabad,Punjab Kings,Sunrisers Hyderabad,133,Sunrisers Hyderabad,runs,13.0,116
+1136586,2018-04-27,2018,League,Arun Jaitley Stadium,Delhi,Kolkata Knight Riders,Delhi Capitals,220,Delhi Capitals,runs,55.0,120
+1136587,2018-04-28,2018,League,Maharashtra Cricket Association Stadium,Pune,Mumbai Indians,Chennai Super Kings,170,Mumbai Indians,wickets,8.0,118
+1136588,2018-04-29,2018,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Sunrisers Hyderabad,152,Sunrisers Hyderabad,runs,11.0,120
+1136589,2018-04-29,2018,League,M.Chinnaswamy Stadium,Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,176,Kolkata Knight Riders,wickets,6.0,115
+1136590,2018-04-30,2018,League,Maharashtra Cricket Association Stadium,Pune,Delhi Capitals,Chennai Super Kings,212,Chennai Super Kings,runs,13.0,120
+1136591,2018-05-01,2018,League,M.Chinnaswamy Stadium,Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,168,Royal Challengers Bengaluru,runs,14.0,120
+1136593,2018-05-03,2018,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Chennai Super Kings,178,Kolkata Knight Riders,wickets,6.0,106
+1136594,2018-05-04,2018,League,Holkar Cricket Stadium,Indore,Mumbai Indians,Punjab Kings,175,Mumbai Indians,wickets,6.0,114
+1136595,2018-05-05,2018,League,Maharashtra Cricket Association Stadium,Pune,Chennai Super Kings,Royal Challengers Bengaluru,128,Chennai Super Kings,wickets,6.0,108
+1136596,2018-05-05,2018,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Delhi Capitals,164,Sunrisers Hyderabad,wickets,7.0,119
+1136597,2018-05-06,2018,League,Wankhede Stadium,Mumbai,Kolkata Knight Riders,Mumbai Indians,182,Mumbai Indians,runs,13.0,120
+1136598,2018-05-06,2018,League,Holkar Cricket Stadium,Indore,Punjab Kings,Rajasthan Royals,153,Punjab Kings,wickets,6.0,112
+1136599,2018-05-07,2018,League,Rajiv Gandhi International Stadium,Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,147,Sunrisers Hyderabad,runs,5.0,120
+1136600,2018-05-08,2018,League,Sawai Mansingh Stadium,Jaipur,Punjab Kings,Rajasthan Royals,159,Rajasthan Royals,runs,15.0,120
+1136601,2018-05-09,2018,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Mumbai Indians,211,Mumbai Indians,runs,102.0,109
+1136602,2018-05-10,2018,League,Arun Jaitley Stadium,Delhi,Sunrisers Hyderabad,Delhi Capitals,188,Sunrisers Hyderabad,wickets,9.0,113
+1136603,2018-05-11,2018,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Chennai Super Kings,177,Rajasthan Royals,wickets,4.0,119
+1136604,2018-05-12,2018,League,Holkar Cricket Stadium,Indore,Punjab Kings,Kolkata Knight Riders,246,Kolkata Knight Riders,runs,31.0,120
+1136605,2018-05-12,2018,League,Arun Jaitley Stadium,Delhi,Royal Challengers Bengaluru,Delhi Capitals,182,Royal Challengers Bengaluru,wickets,5.0,114
+1136606,2018-05-13,2018,League,Maharashtra Cricket Association Stadium,Pune,Chennai Super Kings,Sunrisers Hyderabad,180,Chennai Super Kings,wickets,8.0,114
+1136607,2018-05-13,2018,League,Wankhede Stadium,Mumbai,Rajasthan Royals,Mumbai Indians,169,Rajasthan Royals,wickets,7.0,108
+1136608,2018-05-14,2018,League,Holkar Cricket Stadium,Indore,Royal Challengers Bengaluru,Punjab Kings,89,Royal Challengers Bengaluru,wickets,10.0,49
+1136609,2018-05-15,2018,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Rajasthan Royals,143,Kolkata Knight Riders,wickets,6.0,108
+1136610,2018-05-16,2018,League,Wankhede Stadium,Mumbai,Punjab Kings,Mumbai Indians,187,Mumbai Indians,runs,3.0,120
+1136611,2018-05-17,2018,League,M.Chinnaswamy Stadium,Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,219,Royal Challengers Bengaluru,runs,14.0,120
+1136612,2018-05-18,2018,League,Arun Jaitley Stadium,Delhi,Chennai Super Kings,Delhi Capitals,163,Delhi Capitals,runs,34.0,120
+1136613,2018-05-19,2018,League,Sawai Mansingh Stadium,Jaipur,Royal Challengers Bengaluru,Rajasthan Royals,165,Rajasthan Royals,runs,30.0,116
+1136614,2018-05-19,2018,League,Rajiv Gandhi International Stadium,Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,173,Kolkata Knight Riders,wickets,5.0,118
+1136615,2018-05-20,2018,League,Arun Jaitley Stadium,Delhi,Mumbai Indians,Delhi Capitals,175,Delhi Capitals,runs,11.0,117
+1136616,2018-05-20,2018,League,Maharashtra Cricket Association Stadium,Pune,Chennai Super Kings,Punjab Kings,154,Chennai Super Kings,wickets,5.0,115
+1136617,2018-05-22,2018,Qualifier 1,Wankhede Stadium,Mumbai,Chennai Super Kings,Sunrisers Hyderabad,140,Chennai Super Kings,wickets,2.0,115
+1136618,2018-05-23,2018,Eliminator,Eden Gardens,Kolkata,Rajasthan Royals,Kolkata Knight Riders,170,Kolkata Knight Riders,runs,25.0,120
+1136619,2018-05-25,2018,Qualifier 2,Eden Gardens,Kolkata,Kolkata Knight Riders,Sunrisers Hyderabad,175,Sunrisers Hyderabad,runs,14.0,120
+1136620,2018-05-27,2018,Final,Wankhede Stadium,Mumbai,Chennai Super Kings,Sunrisers Hyderabad,179,Chennai Super Kings,wickets,8.0,111
+1175356,2019-03-23,2019,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,71,Chennai Super Kings,wickets,7.0,106
+1175357,2019-03-24,2019,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Sunrisers Hyderabad,182,Kolkata Knight Riders,wickets,6.0,118
+1175358,2019-03-24,2019,League,Wankhede Stadium,Mumbai,Mumbai Indians,Delhi Capitals,214,Delhi Capitals,runs,37.0,116
+1175359,2019-03-25,2019,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Punjab Kings,185,Punjab Kings,runs,14.0,120
+1175360,2019-03-26,2019,League,Arun Jaitley Stadium,Delhi,Chennai Super Kings,Delhi Capitals,148,Chennai Super Kings,wickets,6.0,118
+1175361,2019-03-27,2019,League,Eden Gardens,Kolkata,Punjab Kings,Kolkata Knight Riders,219,Kolkata Knight Riders,runs,28.0,120
+1175362,2019-03-28,2019,League,M.Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Mumbai Indians,188,Mumbai Indians,runs,6.0,120
+1175363,2019-03-29,2019,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,199,Sunrisers Hyderabad,wickets,5.0,114
+1175364,2019-03-30,2019,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Punjab Kings,Mumbai Indians,177,Punjab Kings,wickets,8.0,112
+1175366,2019-03-31,2019,League,Rajiv Gandhi International Stadium,Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,232,Sunrisers Hyderabad,runs,118.0,119
+1175367,2019-03-31,2019,League,MA Chidambaram Stadium,Chennai,Rajasthan Royals,Chennai Super Kings,176,Chennai Super Kings,runs,8.0,120
+1175368,2019-04-01,2019,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Delhi Capitals,Punjab Kings,167,Punjab Kings,runs,14.0,116
+1175369,2019-04-02,2019,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Royal Challengers Bengaluru,159,Rajasthan Royals,wickets,7.0,119
+1175370,2019-04-03,2019,League,Wankhede Stadium,Mumbai,Chennai Super Kings,Mumbai Indians,171,Mumbai Indians,runs,37.0,120
+1175371,2019-04-04,2019,League,Arun Jaitley Stadium,Delhi,Sunrisers Hyderabad,Delhi Capitals,130,Sunrisers Hyderabad,wickets,5.0,111
+1175372,2019-04-05,2019,League,M.Chinnaswamy Stadium,Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,206,Kolkata Knight Riders,wickets,5.0,115
+1178393,2019-04-06,2019,League,MA Chidambaram Stadium,Chennai,Punjab Kings,Chennai Super Kings,161,Chennai Super Kings,runs,22.0,120
+1178394,2019-04-06,2019,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,137,Mumbai Indians,runs,40.0,106
+1178395,2019-04-07,2019,League,M.Chinnaswamy Stadium,Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,150,Delhi Capitals,wickets,4.0,113
+1178396,2019-04-07,2019,League,Sawai Mansingh Stadium,Jaipur,Kolkata Knight Riders,Rajasthan Royals,140,Kolkata Knight Riders,wickets,8.0,83
+1178397,2019-04-08,2019,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Punjab Kings,Sunrisers Hyderabad,151,Punjab Kings,wickets,6.0,119
+1178398,2019-04-09,2019,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Kolkata Knight Riders,109,Chennai Super Kings,wickets,7.0,104
+1178399,2019-04-10,2019,League,Wankhede Stadium,Mumbai,Mumbai Indians,Punjab Kings,198,Mumbai Indians,wickets,3.0,120
+1178400,2019-04-11,2019,League,Sawai Mansingh Stadium,Jaipur,Chennai Super Kings,Rajasthan Royals,152,Chennai Super Kings,wickets,4.0,120
+1178401,2019-04-12,2019,League,Eden Gardens,Kolkata,Delhi Capitals,Kolkata Knight Riders,179,Delhi Capitals,wickets,7.0,113
+1178402,2019-04-13,2019,League,Wankhede Stadium,Mumbai,Rajasthan Royals,Mumbai Indians,188,Rajasthan Royals,wickets,4.0,117
+1178403,2019-04-13,2019,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Royal Challengers Bengaluru,Punjab Kings,174,Royal Challengers Bengaluru,wickets,8.0,116
+1178404,2019-04-14,2019,League,Eden Gardens,Kolkata,Chennai Super Kings,Kolkata Knight Riders,162,Chennai Super Kings,wickets,5.0,118
+1178405,2019-04-14,2019,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Delhi Capitals,156,Delhi Capitals,runs,39.0,113
+1178406,2019-04-15,2019,League,Wankhede Stadium,Mumbai,Mumbai Indians,Royal Challengers Bengaluru,172,Mumbai Indians,wickets,5.0,114
+1178407,2019-04-16,2019,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Rajasthan Royals,Punjab Kings,183,Punjab Kings,runs,12.0,120
+1178408,2019-04-17,2019,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Chennai Super Kings,133,Sunrisers Hyderabad,wickets,6.0,101
+1178409,2019-04-18,2019,League,Arun Jaitley Stadium,Delhi,Delhi Capitals,Mumbai Indians,169,Mumbai Indians,runs,40.0,120
+1178410,2019-04-19,2019,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Royal Challengers Bengaluru,214,Royal Challengers Bengaluru,runs,10.0,120
+1178411,2019-04-20,2019,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Mumbai Indians,162,Rajasthan Royals,wickets,5.0,115
+1178412,2019-04-20,2019,League,Arun Jaitley Stadium,Delhi,Delhi Capitals,Punjab Kings,164,Delhi Capitals,wickets,5.0,118
+1178413,2019-04-21,2019,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Kolkata Knight Riders,160,Sunrisers Hyderabad,wickets,9.0,90
+1178414,2019-04-21,2019,League,M.Chinnaswamy Stadium,Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,162,Royal Challengers Bengaluru,runs,1.0,120
+1178415,2019-04-22,2019,League,Sawai Mansingh Stadium,Jaipur,Delhi Capitals,Rajasthan Royals,192,Delhi Capitals,wickets,6.0,116
+1178416,2019-04-23,2019,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Sunrisers Hyderabad,176,Chennai Super Kings,wickets,6.0,119
+1178417,2019-04-24,2019,League,M.Chinnaswamy Stadium,Bengaluru,Punjab Kings,Royal Challengers Bengaluru,203,Royal Challengers Bengaluru,runs,17.0,120
+1178418,2019-04-25,2019,League,Eden Gardens,Kolkata,Rajasthan Royals,Kolkata Knight Riders,176,Rajasthan Royals,wickets,3.0,116
+1178419,2019-04-26,2019,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Mumbai Indians,156,Mumbai Indians,runs,46.0,106
+1178420,2019-04-27,2019,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Sunrisers Hyderabad,161,Rajasthan Royals,wickets,7.0,115
+1178421,2019-04-28,2019,League,Arun Jaitley Stadium,Delhi,Royal Challengers Bengaluru,Delhi Capitals,188,Delhi Capitals,runs,16.0,120
+1178422,2019-04-28,2019,League,Eden Gardens,Kolkata,Mumbai Indians,Kolkata Knight Riders,233,Kolkata Knight Riders,runs,34.0,120
+1178423,2019-04-29,2019,League,Rajiv Gandhi International Stadium,Hyderabad,Punjab Kings,Sunrisers Hyderabad,213,Sunrisers Hyderabad,runs,45.0,120
+1178425,2019-05-01,2019,League,MA Chidambaram Stadium,Chennai,Delhi Capitals,Chennai Super Kings,180,Chennai Super Kings,runs,80.0,98
+1178427,2019-05-03,2019,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Kolkata Knight Riders,Punjab Kings,184,Kolkata Knight Riders,wickets,7.0,108
+1178428,2019-05-04,2019,League,Arun Jaitley Stadium,Delhi,Delhi Capitals,Rajasthan Royals,116,Delhi Capitals,wickets,5.0,97
+1178429,2019-05-04,2019,League,M.Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Sunrisers Hyderabad,176,Royal Challengers Bengaluru,wickets,4.0,116
+1178430,2019-05-05,2019,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Punjab Kings,Chennai Super Kings,171,Punjab Kings,wickets,6.0,108
+1178431,2019-05-05,2019,League,Wankhede Stadium,Mumbai,Mumbai Indians,Kolkata Knight Riders,134,Mumbai Indians,wickets,9.0,97
+1181764,2019-05-07,2019,Qualifier 1,MA Chidambaram Stadium,Chennai,Mumbai Indians,Chennai Super Kings,132,Mumbai Indians,wickets,6.0,111
+1181766,2019-05-08,2019,Eliminator,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,Delhi Capitals,Sunrisers Hyderabad,163,Delhi Capitals,wickets,2.0,119
+1181767,2019-05-10,2019,Qualifier 2,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,Chennai Super Kings,Delhi Capitals,148,Chennai Super Kings,wickets,6.0,114
+1181768,2019-05-12,2019,Final,Rajiv Gandhi International Stadium,Hyderabad,Chennai Super Kings,Mumbai Indians,150,Mumbai Indians,runs,1.0,120
+1216492,2020-09-19,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Chennai Super Kings,Mumbai Indians,163,Chennai Super Kings,wickets,5.0,116
+1216534,2020-09-21,2020,League,Dubai International Cricket Stadium,Dubai,Sunrisers Hyderabad,Royal Challengers Bengaluru,164,Royal Challengers Bengaluru,runs,10.0,118
+1216496,2020-09-22,2020,League,Sharjah Cricket Stadium,Sharjah,Chennai Super Kings,Rajasthan Royals,217,Rajasthan Royals,runs,16.0,120
+1216508,2020-09-23,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Kolkata Knight Riders,Mumbai Indians,196,Mumbai Indians,runs,49.0,120
+1216510,2020-09-24,2020,League,Dubai International Cricket Stadium,Dubai,Royal Challengers Bengaluru,Punjab Kings,207,Punjab Kings,runs,97.0,102
+1216539,2020-09-25,2020,League,Dubai International Cricket Stadium,Dubai,Chennai Super Kings,Delhi Capitals,176,Delhi Capitals,runs,44.0,120
+1216545,2020-09-26,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Kolkata Knight Riders,Sunrisers Hyderabad,143,Kolkata Knight Riders,wickets,7.0,108
+1216527,2020-09-27,2020,League,Sharjah Cricket Stadium,Sharjah,Rajasthan Royals,Punjab Kings,224,Rajasthan Royals,wickets,4.0,117
+1216532,2020-09-29,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Delhi Capitals,Sunrisers Hyderabad,163,Sunrisers Hyderabad,runs,15.0,120
+1216504,2020-09-30,2020,League,Dubai International Cricket Stadium,Dubai,Rajasthan Royals,Kolkata Knight Riders,175,Kolkata Knight Riders,runs,37.0,120
+1216503,2020-10-01,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Punjab Kings,Mumbai Indians,192,Mumbai Indians,runs,48.0,120
+1216516,2020-10-02,2020,League,Dubai International Cricket Stadium,Dubai,Chennai Super Kings,Sunrisers Hyderabad,165,Sunrisers Hyderabad,runs,7.0,120
+1216514,2020-10-03,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Royal Challengers Bengaluru,Rajasthan Royals,155,Royal Challengers Bengaluru,wickets,8.0,115
+1216515,2020-10-03,2020,League,Sharjah Cricket Stadium,Sharjah,Kolkata Knight Riders,Delhi Capitals,229,Delhi Capitals,runs,18.0,120
+1216513,2020-10-04,2020,League,Dubai International Cricket Stadium,Dubai,Chennai Super Kings,Punjab Kings,179,Chennai Super Kings,wickets,10.0,106
+1216538,2020-10-04,2020,League,Sharjah Cricket Stadium,Sharjah,Sunrisers Hyderabad,Mumbai Indians,209,Mumbai Indians,runs,34.0,120
+1216519,2020-10-05,2020,League,Dubai International Cricket Stadium,Dubai,Royal Challengers Bengaluru,Delhi Capitals,197,Delhi Capitals,runs,59.0,120
+1216511,2020-10-06,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Rajasthan Royals,Mumbai Indians,194,Mumbai Indians,runs,57.0,109
+1216501,2020-10-07,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Chennai Super Kings,Kolkata Knight Riders,168,Kolkata Knight Riders,runs,10.0,120
+1216542,2020-10-08,2020,League,Dubai International Cricket Stadium,Dubai,Punjab Kings,Sunrisers Hyderabad,202,Sunrisers Hyderabad,runs,69.0,101
+1216500,2020-10-09,2020,League,Sharjah Cricket Stadium,Sharjah,Rajasthan Royals,Delhi Capitals,185,Delhi Capitals,runs,46.0,119
+1216523,2020-10-10,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Punjab Kings,Kolkata Knight Riders,165,Kolkata Knight Riders,runs,2.0,120
+1216525,2020-10-10,2020,League,Dubai International Cricket Stadium,Dubai,Chennai Super Kings,Royal Challengers Bengaluru,170,Royal Challengers Bengaluru,runs,37.0,120
+1216507,2020-10-11,2020,League,Dubai International Cricket Stadium,Dubai,Rajasthan Royals,Sunrisers Hyderabad,159,Rajasthan Royals,wickets,5.0,119
+1216529,2020-10-11,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Mumbai Indians,Delhi Capitals,163,Mumbai Indians,wickets,5.0,118
+1216540,2020-10-12,2020,League,Sharjah Cricket Stadium,Sharjah,Kolkata Knight Riders,Royal Challengers Bengaluru,195,Royal Challengers Bengaluru,runs,82.0,120
+1216528,2020-10-13,2020,League,Dubai International Cricket Stadium,Dubai,Sunrisers Hyderabad,Chennai Super Kings,168,Chennai Super Kings,runs,20.0,120
+1216543,2020-10-14,2020,League,Dubai International Cricket Stadium,Dubai,Rajasthan Royals,Delhi Capitals,162,Delhi Capitals,runs,13.0,120
+1216531,2020-10-15,2020,League,Sharjah Cricket Stadium,Sharjah,Punjab Kings,Royal Challengers Bengaluru,172,Punjab Kings,wickets,8.0,120
+1216526,2020-10-16,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Mumbai Indians,Kolkata Knight Riders,149,Mumbai Indians,wickets,8.0,101
+1216509,2020-10-17,2020,League,Sharjah Cricket Stadium,Sharjah,Delhi Capitals,Chennai Super Kings,180,Delhi Capitals,wickets,5.0,119
+1216522,2020-10-17,2020,League,Dubai International Cricket Stadium,Dubai,Royal Challengers Bengaluru,Rajasthan Royals,178,Royal Challengers Bengaluru,wickets,7.0,118
+1216533,2020-10-19,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Rajasthan Royals,Chennai Super Kings,126,Rajasthan Royals,wickets,7.0,105
+1216546,2020-10-20,2020,League,Dubai International Cricket Stadium,Dubai,Punjab Kings,Delhi Capitals,165,Punjab Kings,wickets,5.0,114
+1216494,2020-10-21,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Royal Challengers Bengaluru,Kolkata Knight Riders,85,Royal Challengers Bengaluru,wickets,8.0,81
+1216518,2020-10-22,2020,League,Dubai International Cricket Stadium,Dubai,Sunrisers Hyderabad,Rajasthan Royals,155,Sunrisers Hyderabad,wickets,8.0,109
+1216521,2020-10-23,2020,League,Sharjah Cricket Stadium,Sharjah,Mumbai Indians,Chennai Super Kings,115,Mumbai Indians,wickets,10.0,74
+1216497,2020-10-24,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Delhi Capitals,Kolkata Knight Riders,195,Kolkata Knight Riders,runs,59.0,121
+1216498,2020-10-24,2020,League,Dubai International Cricket Stadium,Dubai,Sunrisers Hyderabad,Punjab Kings,127,Punjab Kings,runs,12.0,119
+1216541,2020-10-25,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Rajasthan Royals,Mumbai Indians,196,Rajasthan Royals,wickets,8.0,110
+1216544,2020-10-25,2020,League,Dubai International Cricket Stadium,Dubai,Chennai Super Kings,Royal Challengers Bengaluru,146,Chennai Super Kings,wickets,8.0,112
+1216520,2020-10-26,2020,League,Sharjah Cricket Stadium,Sharjah,Punjab Kings,Kolkata Knight Riders,150,Punjab Kings,wickets,8.0,113
+1216524,2020-10-27,2020,League,Dubai International Cricket Stadium,Dubai,Delhi Capitals,Sunrisers Hyderabad,220,Sunrisers Hyderabad,runs,88.0,114
+1216499,2020-10-28,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Mumbai Indians,Royal Challengers Bengaluru,165,Mumbai Indians,wickets,5.0,115
+1216536,2020-10-29,2020,League,Dubai International Cricket Stadium,Dubai,Chennai Super Kings,Kolkata Knight Riders,173,Chennai Super Kings,wickets,6.0,120
+1216537,2020-10-30,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Rajasthan Royals,Punjab Kings,186,Rajasthan Royals,wickets,7.0,105
+1216502,2020-10-31,2020,League,Sharjah Cricket Stadium,Sharjah,Sunrisers Hyderabad,Royal Challengers Bengaluru,121,Sunrisers Hyderabad,wickets,5.0,85
+1216535,2020-10-31,2020,League,Dubai International Cricket Stadium,Dubai,Mumbai Indians,Delhi Capitals,111,Mumbai Indians,wickets,9.0,86
+1216506,2020-11-01,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Chennai Super Kings,Punjab Kings,154,Chennai Super Kings,wickets,9.0,113
+1216530,2020-11-01,2020,League,Dubai International Cricket Stadium,Dubai,Rajasthan Royals,Kolkata Knight Riders,192,Kolkata Knight Riders,runs,60.0,120
+1216505,2020-11-02,2020,League,Sheikh Zayed Stadium,Abu Dhabi,Delhi Capitals,Royal Challengers Bengaluru,153,Delhi Capitals,wickets,6.0,114
+1216495,2020-11-03,2020,League,Sharjah Cricket Stadium,Sharjah,Sunrisers Hyderabad,Mumbai Indians,150,Sunrisers Hyderabad,wickets,10.0,103
+1237177,2020-11-05,2020,Qualifier 1,Dubai International Cricket Stadium,Dubai,Delhi Capitals,Mumbai Indians,201,Mumbai Indians,runs,57.0,120
+1237178,2020-11-06,2020,Eliminator,Sheikh Zayed Stadium,Abu Dhabi,Sunrisers Hyderabad,Royal Challengers Bengaluru,132,Sunrisers Hyderabad,wickets,6.0,118
+1237180,2020-11-08,2020,Qualifier 2,Sheikh Zayed Stadium,Abu Dhabi,Sunrisers Hyderabad,Delhi Capitals,190,Delhi Capitals,runs,17.0,120
+1237181,2020-11-10,2020,Final,Dubai International Cricket Stadium,Dubai,Mumbai Indians,Delhi Capitals,157,Mumbai Indians,wickets,5.0,112
+1254058,2021-04-09,2021,League,MA Chidambaram Stadium,Chennai,Royal Challengers Bengaluru,Mumbai Indians,160,Royal Challengers Bengaluru,wickets,2.0,120
+1254059,2021-04-10,2021,League,Wankhede Stadium,Mumbai,Delhi Capitals,Chennai Super Kings,189,Delhi Capitals,wickets,7.0,112
+1254060,2021-04-11,2021,League,MA Chidambaram Stadium,Chennai,Sunrisers Hyderabad,Kolkata Knight Riders,188,Kolkata Knight Riders,runs,10.0,120
+1254061,2021-04-12,2021,League,Wankhede Stadium,Mumbai,Rajasthan Royals,Punjab Kings,222,Punjab Kings,runs,4.0,120
+1254062,2021-04-13,2021,League,MA Chidambaram Stadium,Chennai,Kolkata Knight Riders,Mumbai Indians,153,Mumbai Indians,runs,10.0,120
+1254063,2021-04-14,2021,League,MA Chidambaram Stadium,Chennai,Sunrisers Hyderabad,Royal Challengers Bengaluru,150,Royal Challengers Bengaluru,runs,6.0,120
+1254064,2021-04-15,2021,League,Wankhede Stadium,Mumbai,Rajasthan Royals,Delhi Capitals,148,Rajasthan Royals,wickets,3.0,118
+1254065,2021-04-16,2021,League,Wankhede Stadium,Mumbai,Chennai Super Kings,Punjab Kings,107,Chennai Super Kings,wickets,6.0,94
+1254066,2021-04-17,2021,League,MA Chidambaram Stadium,Chennai,Sunrisers Hyderabad,Mumbai Indians,151,Mumbai Indians,runs,13.0,118
+1254067,2021-04-18,2021,League,MA Chidambaram Stadium,Chennai,Kolkata Knight Riders,Royal Challengers Bengaluru,205,Royal Challengers Bengaluru,runs,38.0,120
+1254068,2021-04-18,2021,League,Wankhede Stadium,Mumbai,Delhi Capitals,Punjab Kings,196,Delhi Capitals,wickets,6.0,110
+1254069,2021-04-19,2021,League,Wankhede Stadium,Mumbai,Rajasthan Royals,Chennai Super Kings,189,Chennai Super Kings,runs,45.0,120
+1254070,2021-04-20,2021,League,MA Chidambaram Stadium,Chennai,Delhi Capitals,Mumbai Indians,138,Delhi Capitals,wickets,6.0,115
+1254071,2021-04-21,2021,League,MA Chidambaram Stadium,Chennai,Sunrisers Hyderabad,Punjab Kings,121,Sunrisers Hyderabad,wickets,9.0,112
+1254072,2021-04-21,2021,League,Wankhede Stadium,Mumbai,Kolkata Knight Riders,Chennai Super Kings,221,Chennai Super Kings,runs,18.0,115
+1254073,2021-04-22,2021,League,Wankhede Stadium,Mumbai,Royal Challengers Bengaluru,Rajasthan Royals,178,Royal Challengers Bengaluru,wickets,10.0,99
+1254074,2021-04-23,2021,League,MA Chidambaram Stadium,Chennai,Punjab Kings,Mumbai Indians,132,Punjab Kings,wickets,9.0,106
+1254075,2021-04-24,2021,League,Wankhede Stadium,Mumbai,Rajasthan Royals,Kolkata Knight Riders,134,Rajasthan Royals,wickets,6.0,113
+1254076,2021-04-25,2021,League,Wankhede Stadium,Mumbai,Royal Challengers Bengaluru,Chennai Super Kings,192,Chennai Super Kings,runs,69.0,120
+1254078,2021-04-26,2021,League,Narendra Modi Stadium,Ahmedabad,Kolkata Knight Riders,Punjab Kings,124,Kolkata Knight Riders,wickets,5.0,100
+1254079,2021-04-27,2021,League,Narendra Modi Stadium,Ahmedabad,Delhi Capitals,Royal Challengers Bengaluru,172,Royal Challengers Bengaluru,runs,1.0,120
+1254080,2021-04-28,2021,League,Arun Jaitley Stadium,Delhi,Chennai Super Kings,Sunrisers Hyderabad,172,Chennai Super Kings,wickets,7.0,111
+1254081,2021-04-29,2021,League,Arun Jaitley Stadium,Delhi,Mumbai Indians,Rajasthan Royals,172,Mumbai Indians,wickets,7.0,111
+1254082,2021-04-29,2021,League,Narendra Modi Stadium,Ahmedabad,Delhi Capitals,Kolkata Knight Riders,155,Delhi Capitals,wickets,7.0,99
+1254083,2021-04-30,2021,League,Narendra Modi Stadium,Ahmedabad,Royal Challengers Bengaluru,Punjab Kings,180,Punjab Kings,runs,34.0,120
+1254084,2021-05-01,2021,League,Arun Jaitley Stadium,Delhi,Mumbai Indians,Chennai Super Kings,219,Mumbai Indians,wickets,4.0,120
+1254085,2021-05-02,2021,League,Arun Jaitley Stadium,Delhi,Sunrisers Hyderabad,Rajasthan Royals,221,Rajasthan Royals,runs,55.0,120
+1254086,2021-05-02,2021,League,Narendra Modi Stadium,Ahmedabad,Delhi Capitals,Punjab Kings,167,Delhi Capitals,wickets,7.0,106
+1254104,2021-09-19,2021,League,Dubai International Cricket Stadium,Dubai,Mumbai Indians,Chennai Super Kings,157,Chennai Super Kings,runs,20.0,120
+1254087,2021-09-20,2021,League,Zayed Cricket Stadium,Abu Dhabi,Kolkata Knight Riders,Royal Challengers Bengaluru,93,Kolkata Knight Riders,wickets,9.0,60
+1254111,2021-09-21,2021,League,Dubai International Cricket Stadium,Dubai,Punjab Kings,Rajasthan Royals,186,Rajasthan Royals,runs,2.0,120
+1254105,2021-09-22,2021,League,Dubai International Cricket Stadium,Dubai,Delhi Capitals,Sunrisers Hyderabad,135,Delhi Capitals,wickets,8.0,107
+1254096,2021-09-23,2021,League,Zayed Cricket Stadium,Abu Dhabi,Kolkata Knight Riders,Mumbai Indians,156,Kolkata Knight Riders,wickets,7.0,91
+1254113,2021-09-24,2021,League,Sharjah Cricket Stadium,Sharjah,Chennai Super Kings,Royal Challengers Bengaluru,157,Chennai Super Kings,wickets,6.0,109
+1254097,2021-09-25,2021,League,Zayed Cricket Stadium,Abu Dhabi,Rajasthan Royals,Delhi Capitals,155,Delhi Capitals,runs,33.0,120
+1254107,2021-09-25,2021,League,Sharjah Cricket Stadium,Sharjah,Sunrisers Hyderabad,Punjab Kings,126,Punjab Kings,runs,5.0,120
+1254098,2021-09-26,2021,League,Zayed Cricket Stadium,Abu Dhabi,Chennai Super Kings,Kolkata Knight Riders,172,Chennai Super Kings,wickets,2.0,120
+1254108,2021-09-26,2021,League,Dubai International Cricket Stadium,Dubai,Mumbai Indians,Royal Challengers Bengaluru,166,Royal Challengers Bengaluru,runs,54.0,109
+1254100,2021-09-27,2021,League,Dubai International Cricket Stadium,Dubai,Sunrisers Hyderabad,Rajasthan Royals,165,Sunrisers Hyderabad,wickets,7.0,111
+1254092,2021-09-28,2021,League,Sharjah Cricket Stadium,Sharjah,Kolkata Knight Riders,Delhi Capitals,128,Kolkata Knight Riders,wickets,3.0,110
+1254099,2021-09-28,2021,League,Zayed Cricket Stadium,Abu Dhabi,Mumbai Indians,Punjab Kings,136,Mumbai Indians,wickets,6.0,114
+1254103,2021-09-29,2021,League,Dubai International Cricket Stadium,Dubai,Royal Challengers Bengaluru,Rajasthan Royals,150,Royal Challengers Bengaluru,wickets,7.0,103
+1254091,2021-09-30,2021,League,Sharjah Cricket Stadium,Sharjah,Chennai Super Kings,Sunrisers Hyderabad,135,Chennai Super Kings,wickets,6.0,118
+1254102,2021-10-01,2021,League,Dubai International Cricket Stadium,Dubai,Punjab Kings,Kolkata Knight Riders,166,Punjab Kings,wickets,5.0,117
+1254089,2021-10-02,2021,League,Zayed Cricket Stadium,Abu Dhabi,Rajasthan Royals,Chennai Super Kings,190,Rajasthan Royals,wickets,7.0,105
+1254112,2021-10-02,2021,League,Sharjah Cricket Stadium,Sharjah,Delhi Capitals,Mumbai Indians,130,Delhi Capitals,wickets,4.0,115
+1254090,2021-10-03,2021,League,Sharjah Cricket Stadium,Sharjah,Punjab Kings,Royal Challengers Bengaluru,165,Royal Challengers Bengaluru,runs,6.0,120
+1254109,2021-10-03,2021,League,Dubai International Cricket Stadium,Dubai,Kolkata Knight Riders,Sunrisers Hyderabad,116,Kolkata Knight Riders,wickets,6.0,118
+1254110,2021-10-04,2021,League,Dubai International Cricket Stadium,Dubai,Delhi Capitals,Chennai Super Kings,137,Delhi Capitals,wickets,3.0,118
+1254093,2021-10-05,2021,League,Sharjah Cricket Stadium,Sharjah,Mumbai Indians,Rajasthan Royals,91,Mumbai Indians,wickets,8.0,50
+1254095,2021-10-06,2021,League,Zayed Cricket Stadium,Abu Dhabi,Royal Challengers Bengaluru,Sunrisers Hyderabad,142,Sunrisers Hyderabad,runs,4.0,120
+1254094,2021-10-07,2021,League,Dubai International Cricket Stadium,Dubai,Punjab Kings,Chennai Super Kings,135,Punjab Kings,wickets,6.0,78
+1254106,2021-10-07,2021,League,Sharjah Cricket Stadium,Sharjah,Rajasthan Royals,Kolkata Knight Riders,172,Kolkata Knight Riders,runs,86.0,97
+1254088,2021-10-08,2021,League,Zayed Cricket Stadium,Abu Dhabi,Sunrisers Hyderabad,Mumbai Indians,236,Mumbai Indians,runs,42.0,120
+1254101,2021-10-08,2021,League,Dubai International Cricket Stadium,Dubai,Royal Challengers Bengaluru,Delhi Capitals,165,Royal Challengers Bengaluru,wickets,7.0,120
+1254114,2021-10-10,2021,Qualifier 1,Dubai International Cricket Stadium,Dubai,Chennai Super Kings,Delhi Capitals,173,Chennai Super Kings,wickets,4.0,118
+1254115,2021-10-11,2021,Eliminator,Sharjah Cricket Stadium,Sharjah,Kolkata Knight Riders,Royal Challengers Bengaluru,139,Kolkata Knight Riders,wickets,4.0,118
+1254116,2021-10-13,2021,Qualifier 2,Sharjah Cricket Stadium,Sharjah,Kolkata Knight Riders,Delhi Capitals,136,Kolkata Knight Riders,wickets,3.0,119
+1254117,2021-10-15,2021,Final,Dubai International Cricket Stadium,Dubai,Kolkata Knight Riders,Chennai Super Kings,193,Chennai Super Kings,runs,27.0,120
+1304047,2022-03-26,2022,League,Wankhede Stadium,Mumbai,Kolkata Knight Riders,Chennai Super Kings,132,Kolkata Knight Riders,wickets,6.0,111
+1304048,2022-03-27,2022,League,Brabourne Stadium,Mumbai,Delhi Capitals,Mumbai Indians,178,Delhi Capitals,wickets,4.0,110
+1304049,2022-03-27,2022,League,Dr DY Patil Sports Academy,Mumbai,Punjab Kings,Royal Challengers Bengaluru,206,Punjab Kings,wickets,5.0,114
+1304050,2022-03-28,2022,League,Wankhede Stadium,Mumbai,Gujarat Titans,Lucknow Super Giants,159,Gujarat Titans,wickets,5.0,118
+1304051,2022-03-29,2022,League,Maharashtra Cricket Association Stadium,Pune,Sunrisers Hyderabad,Rajasthan Royals,211,Rajasthan Royals,runs,61.0,120
+1304052,2022-03-30,2022,League,Dr DY Patil Sports Academy,Mumbai,Royal Challengers Bengaluru,Kolkata Knight Riders,129,Royal Challengers Bengaluru,wickets,3.0,116
+1304053,2022-03-31,2022,League,Brabourne Stadium,Mumbai,Lucknow Super Giants,Chennai Super Kings,211,Lucknow Super Giants,wickets,6.0,117
+1304054,2022-04-01,2022,League,Wankhede Stadium,Mumbai,Kolkata Knight Riders,Punjab Kings,138,Kolkata Knight Riders,wickets,6.0,87
+1304055,2022-04-02,2022,League,Dr DY Patil Sports Academy,Mumbai,Mumbai Indians,Rajasthan Royals,194,Rajasthan Royals,runs,23.0,120
+1304056,2022-04-02,2022,League,Maharashtra Cricket Association Stadium,Pune,Delhi Capitals,Gujarat Titans,172,Gujarat Titans,runs,14.0,120
+1304057,2022-04-03,2022,League,Brabourne Stadium,Mumbai,Chennai Super Kings,Punjab Kings,181,Punjab Kings,runs,54.0,108
+1304058,2022-04-04,2022,League,Dr DY Patil Sports Academy,Mumbai,Sunrisers Hyderabad,Lucknow Super Giants,170,Lucknow Super Giants,runs,12.0,120
+1304059,2022-04-05,2022,League,Wankhede Stadium,Mumbai,Royal Challengers Bengaluru,Rajasthan Royals,170,Royal Challengers Bengaluru,wickets,4.0,115
+1304060,2022-04-06,2022,League,Maharashtra Cricket Association Stadium,Pune,Kolkata Knight Riders,Mumbai Indians,162,Kolkata Knight Riders,wickets,5.0,96
+1304061,2022-04-07,2022,League,Dr DY Patil Sports Academy,Mumbai,Lucknow Super Giants,Delhi Capitals,150,Lucknow Super Giants,wickets,6.0,118
+1304062,2022-04-08,2022,League,Brabourne Stadium,Mumbai,Gujarat Titans,Punjab Kings,190,Gujarat Titans,wickets,6.0,120
+1304063,2022-04-09,2022,League,Dr DY Patil Sports Academy,Mumbai,Sunrisers Hyderabad,Chennai Super Kings,155,Sunrisers Hyderabad,wickets,8.0,106
+1304064,2022-04-09,2022,League,Maharashtra Cricket Association Stadium,Pune,Royal Challengers Bengaluru,Mumbai Indians,152,Royal Challengers Bengaluru,wickets,7.0,111
+1304065,2022-04-10,2022,League,Brabourne Stadium,Mumbai,Kolkata Knight Riders,Delhi Capitals,216,Delhi Capitals,runs,44.0,118
+1304066,2022-04-10,2022,League,Wankhede Stadium,Mumbai,Lucknow Super Giants,Rajasthan Royals,166,Rajasthan Royals,runs,3.0,120
+1304067,2022-04-11,2022,League,Dr DY Patil Sports Academy,Mumbai,Sunrisers Hyderabad,Gujarat Titans,163,Sunrisers Hyderabad,wickets,8.0,115
+1304068,2022-04-12,2022,League,Dr DY Patil Sports Academy,Mumbai,Royal Challengers Bengaluru,Chennai Super Kings,217,Chennai Super Kings,runs,23.0,120
+1304069,2022-04-13,2022,League,Maharashtra Cricket Association Stadium,Pune,Mumbai Indians,Punjab Kings,199,Punjab Kings,runs,12.0,120
+1304070,2022-04-14,2022,League,Dr DY Patil Sports Academy,Mumbai,Rajasthan Royals,Gujarat Titans,193,Gujarat Titans,runs,37.0,120
+1304071,2022-04-15,2022,League,Brabourne Stadium,Mumbai,Sunrisers Hyderabad,Kolkata Knight Riders,176,Sunrisers Hyderabad,wickets,7.0,107
+1304072,2022-04-16,2022,League,Brabourne Stadium,Mumbai,Mumbai Indians,Lucknow Super Giants,200,Lucknow Super Giants,runs,18.0,120
+1304073,2022-04-16,2022,League,Wankhede Stadium,Mumbai,Delhi Capitals,Royal Challengers Bengaluru,190,Royal Challengers Bengaluru,runs,16.0,120
+1304074,2022-04-17,2022,League,Dr DY Patil Sports Academy,Mumbai,Sunrisers Hyderabad,Punjab Kings,152,Sunrisers Hyderabad,wickets,7.0,113
+1304075,2022-04-17,2022,League,Maharashtra Cricket Association Stadium,Pune,Gujarat Titans,Chennai Super Kings,170,Gujarat Titans,wickets,3.0,119
+1304076,2022-04-18,2022,League,Brabourne Stadium,Mumbai,Kolkata Knight Riders,Rajasthan Royals,218,Rajasthan Royals,runs,7.0,118
+1304077,2022-04-19,2022,League,Dr DY Patil Sports Academy,Mumbai,Lucknow Super Giants,Royal Challengers Bengaluru,182,Royal Challengers Bengaluru,runs,18.0,120
+1304078,2022-04-20,2022,League,Brabourne Stadium,Mumbai,Delhi Capitals,Punjab Kings,116,Delhi Capitals,wickets,9.0,63
+1304079,2022-04-21,2022,League,Dr DY Patil Sports Academy,Navi Mumbai,Chennai Super Kings,Mumbai Indians,156,Chennai Super Kings,wickets,3.0,120
+1304080,2022-04-22,2022,League,Wankhede Stadium,Mumbai,Delhi Capitals,Rajasthan Royals,223,Rajasthan Royals,runs,15.0,121
+1304081,2022-04-23,2022,League,Dr DY Patil Sports Academy,Navi Mumbai,Kolkata Knight Riders,Gujarat Titans,157,Gujarat Titans,runs,8.0,120
+1304082,2022-04-23,2022,League,Brabourne Stadium,Mumbai,Sunrisers Hyderabad,Royal Challengers Bengaluru,69,Sunrisers Hyderabad,wickets,9.0,48
+1304083,2022-04-24,2022,League,Wankhede Stadium,Mumbai,Mumbai Indians,Lucknow Super Giants,169,Lucknow Super Giants,runs,36.0,120
+1304084,2022-04-25,2022,League,Wankhede Stadium,Mumbai,Chennai Super Kings,Punjab Kings,188,Punjab Kings,runs,11.0,120
+1304085,2022-04-26,2022,League,Maharashtra Cricket Association Stadium,Pune,Royal Challengers Bengaluru,Rajasthan Royals,145,Rajasthan Royals,runs,29.0,117
+1304086,2022-04-27,2022,League,Wankhede Stadium,Mumbai,Gujarat Titans,Sunrisers Hyderabad,196,Gujarat Titans,wickets,5.0,120
+1304087,2022-04-28,2022,League,Wankhede Stadium,Mumbai,Delhi Capitals,Kolkata Knight Riders,147,Delhi Capitals,wickets,4.0,114
+1304088,2022-04-29,2022,League,Maharashtra Cricket Association Stadium,Pune,Punjab Kings,Lucknow Super Giants,154,Lucknow Super Giants,runs,20.0,120
+1304089,2022-04-30,2022,League,Brabourne Stadium,Mumbai,Gujarat Titans,Royal Challengers Bengaluru,171,Gujarat Titans,wickets,6.0,117
+1304090,2022-04-30,2022,League,Dr DY Patil Sports Academy,Navi Mumbai,Mumbai Indians,Rajasthan Royals,159,Mumbai Indians,wickets,5.0,116
+1304091,2022-05-01,2022,League,Wankhede Stadium,Mumbai,Delhi Capitals,Lucknow Super Giants,196,Lucknow Super Giants,runs,6.0,120
+1304092,2022-05-01,2022,League,Maharashtra Cricket Association Stadium,Pune,Sunrisers Hyderabad,Chennai Super Kings,203,Chennai Super Kings,runs,13.0,120
+1304093,2022-05-02,2022,League,Wankhede Stadium,Mumbai,Kolkata Knight Riders,Rajasthan Royals,153,Kolkata Knight Riders,wickets,7.0,115
+1304094,2022-05-03,2022,League,Dr DY Patil Sports Academy,Navi Mumbai,Punjab Kings,Gujarat Titans,144,Punjab Kings,wickets,8.0,96
+1304095,2022-05-04,2022,League,Maharashtra Cricket Association Stadium,Pune,Chennai Super Kings,Royal Challengers Bengaluru,174,Royal Challengers Bengaluru,runs,13.0,120
+1304096,2022-05-05,2022,League,Brabourne Stadium,Mumbai,Sunrisers Hyderabad,Delhi Capitals,208,Delhi Capitals,runs,21.0,120
+1304097,2022-05-06,2022,League,Brabourne Stadium,Mumbai,Gujarat Titans,Mumbai Indians,178,Mumbai Indians,runs,5.0,120
+1304098,2022-05-07,2022,League,Wankhede Stadium,Mumbai,Rajasthan Royals,Punjab Kings,190,Rajasthan Royals,wickets,6.0,118
+1304099,2022-05-07,2022,League,Maharashtra Cricket Association Stadium,Pune,Kolkata Knight Riders,Lucknow Super Giants,177,Lucknow Super Giants,runs,75.0,87
+1304100,2022-05-08,2022,League,Wankhede Stadium,Mumbai,Sunrisers Hyderabad,Royal Challengers Bengaluru,193,Royal Challengers Bengaluru,runs,67.0,116
+1304101,2022-05-08,2022,League,Dr DY Patil Sports Academy,Navi Mumbai,Delhi Capitals,Chennai Super Kings,209,Chennai Super Kings,runs,91.0,106
+1304102,2022-05-09,2022,League,Dr DY Patil Sports Academy,Navi Mumbai,Mumbai Indians,Kolkata Knight Riders,166,Kolkata Knight Riders,runs,52.0,105
+1304103,2022-05-10,2022,League,Maharashtra Cricket Association Stadium,Pune,Lucknow Super Giants,Gujarat Titans,145,Gujarat Titans,runs,62.0,83
+1304104,2022-05-11,2022,League,Dr DY Patil Sports Academy,Navi Mumbai,Delhi Capitals,Rajasthan Royals,161,Delhi Capitals,wickets,8.0,109
+1304105,2022-05-12,2022,League,Wankhede Stadium,Mumbai,Mumbai Indians,Chennai Super Kings,98,Mumbai Indians,wickets,5.0,89
+1304106,2022-05-13,2022,League,Brabourne Stadium,Mumbai,Royal Challengers Bengaluru,Punjab Kings,210,Punjab Kings,runs,54.0,120
+1304107,2022-05-14,2022,League,Maharashtra Cricket Association Stadium,Pune,Sunrisers Hyderabad,Kolkata Knight Riders,178,Kolkata Knight Riders,runs,54.0,120
+1304108,2022-05-15,2022,League,Wankhede Stadium,Mumbai,Gujarat Titans,Chennai Super Kings,134,Gujarat Titans,wickets,7.0,115
+1304109,2022-05-15,2022,League,Brabourne Stadium,Mumbai,Lucknow Super Giants,Rajasthan Royals,179,Rajasthan Royals,runs,24.0,120
+1304110,2022-05-16,2022,League,Dr DY Patil Sports Academy,Navi Mumbai,Punjab Kings,Delhi Capitals,160,Delhi Capitals,runs,17.0,120
+1304111,2022-05-17,2022,League,Wankhede Stadium,Mumbai,Mumbai Indians,Sunrisers Hyderabad,194,Sunrisers Hyderabad,runs,3.0,121
+1304112,2022-05-18,2022,League,Dr DY Patil Sports Academy,Navi Mumbai,Kolkata Knight Riders,Lucknow Super Giants,211,Lucknow Super Giants,runs,2.0,120
+1304113,2022-05-19,2022,League,Wankhede Stadium,Mumbai,Royal Challengers Bengaluru,Gujarat Titans,169,Royal Challengers Bengaluru,wickets,8.0,112
+1304114,2022-05-20,2022,League,Brabourne Stadium,Mumbai,Rajasthan Royals,Chennai Super Kings,151,Rajasthan Royals,wickets,5.0,118
+1304115,2022-05-21,2022,League,Wankhede Stadium,Mumbai,Mumbai Indians,Delhi Capitals,160,Mumbai Indians,wickets,5.0,115
+1304116,2022-05-22,2022,League,Wankhede Stadium,Mumbai,Punjab Kings,Sunrisers Hyderabad,158,Punjab Kings,wickets,5.0,91
+1312197,2022-05-24,2022,Qualifier 1,Eden Gardens,Kolkata,Gujarat Titans,Rajasthan Royals,189,Gujarat Titans,wickets,7.0,117
+1312198,2022-05-25,2022,Eliminator,Eden Gardens,Kolkata,Lucknow Super Giants,Royal Challengers Bengaluru,208,Royal Challengers Bengaluru,runs,14.0,120
+1312199,2022-05-27,2022,Qualifier 2,Narendra Modi Stadium,Ahmedabad,Rajasthan Royals,Royal Challengers Bengaluru,158,Rajasthan Royals,wickets,7.0,109
+1312200,2022-05-29,2022,Final,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Rajasthan Royals,131,Gujarat Titans,wickets,7.0,109
+1359475,2023-03-31,2023,League,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Chennai Super Kings,179,Gujarat Titans,wickets,5.0,116
+1359477,2023-04-01,2023,League,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow,Delhi Capitals,Lucknow Super Giants,194,Lucknow Super Giants,runs,50.0,120
+1359478,2023-04-02,2023,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,204,Rajasthan Royals,runs,72.0,120
+1359479,2023-04-02,2023,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Mumbai Indians,172,Royal Challengers Bengaluru,wickets,8.0,98
+1359480,2023-04-03,2023,League,MA Chidambaram Stadium,Chennai,Lucknow Super Giants,Chennai Super Kings,218,Chennai Super Kings,runs,12.0,121
+1359481,2023-04-04,2023,League,Arun Jaitley Stadium,Delhi,Gujarat Titans,Delhi Capitals,163,Gujarat Titans,wickets,6.0,109
+1359482,2023-04-05,2023,League,Barsapara Cricket Stadium,Guwahati,Rajasthan Royals,Punjab Kings,198,Punjab Kings,runs,5.0,120
+1359483,2023-04-06,2023,League,Eden Gardens,Kolkata,Royal Challengers Bengaluru,Kolkata Knight Riders,205,Kolkata Knight Riders,runs,81.0,106
+1359484,2023-04-07,2023,League,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Sunrisers Hyderabad,122,Lucknow Super Giants,wickets,5.0,96
+1359485,2023-04-08,2023,League,Barsapara Cricket Stadium,Guwahati,Delhi Capitals,Rajasthan Royals,200,Rajasthan Royals,runs,57.0,120
+1359486,2023-04-08,2023,League,Wankhede Stadium,Mumbai,Chennai Super Kings,Mumbai Indians,158,Chennai Super Kings,wickets,7.0,109
+1359487,2023-04-09,2023,League,Narendra Modi Stadium,Ahmedabad,Kolkata Knight Riders,Gujarat Titans,205,Kolkata Knight Riders,wickets,3.0,120
+1359488,2023-04-09,2023,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Punjab Kings,144,Sunrisers Hyderabad,wickets,8.0,103
+1359489,2023-04-10,2023,League,M Chinnaswamy Stadium,Bengaluru,Lucknow Super Giants,Royal Challengers Bengaluru,213,Lucknow Super Giants,wickets,1.0,120
+1359490,2023-04-11,2023,League,Arun Jaitley Stadium,Delhi,Mumbai Indians,Delhi Capitals,173,Mumbai Indians,wickets,6.0,120
+1359491,2023-04-12,2023,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Rajasthan Royals,176,Rajasthan Royals,runs,3.0,120
+1359492,2023-04-13,2023,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Gujarat Titans,Punjab Kings,154,Gujarat Titans,wickets,6.0,119
+1359493,2023-04-14,2023,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Sunrisers Hyderabad,229,Sunrisers Hyderabad,runs,23.0,121
+1359494,2023-04-15,2023,League,M Chinnaswamy Stadium,Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,175,Royal Challengers Bengaluru,runs,23.0,120
+1359495,2023-04-15,2023,League,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow,Punjab Kings,Lucknow Super Giants,160,Punjab Kings,wickets,2.0,117
+1359496,2023-04-16,2023,League,Wankhede Stadium,Mumbai,Mumbai Indians,Kolkata Knight Riders,186,Mumbai Indians,wickets,5.0,106
+1359497,2023-04-16,2023,League,Narendra Modi Stadium,Ahmedabad,Rajasthan Royals,Gujarat Titans,178,Rajasthan Royals,wickets,3.0,116
+1359498,2023-04-17,2023,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,227,Chennai Super Kings,runs,8.0,120
+1359499,2023-04-18,2023,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,193,Mumbai Indians,runs,14.0,119
+1359500,2023-04-19,2023,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Lucknow Super Giants,155,Lucknow Super Giants,runs,10.0,120
+1359501,2023-04-20,2023,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Punjab Kings,Royal Challengers Bengaluru,175,Royal Challengers Bengaluru,runs,24.0,110
+1359502,2023-04-20,2023,League,Arun Jaitley Stadium,Delhi,Delhi Capitals,Kolkata Knight Riders,128,Delhi Capitals,wickets,4.0,116
+1359503,2023-04-21,2023,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Sunrisers Hyderabad,135,Chennai Super Kings,wickets,7.0,112
+1359504,2023-04-22,2023,League,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Gujarat Titans,136,Gujarat Titans,runs,7.0,120
+1359505,2023-04-22,2023,League,Wankhede Stadium,Mumbai,Mumbai Indians,Punjab Kings,215,Punjab Kings,runs,13.0,120
+1359506,2023-04-23,2023,League,M Chinnaswamy Stadium,Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,190,Royal Challengers Bengaluru,runs,7.0,120
+1359507,2023-04-23,2023,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Chennai Super Kings,236,Chennai Super Kings,runs,49.0,120
+1359508,2023-04-24,2023,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Delhi Capitals,145,Delhi Capitals,runs,7.0,120
+1359509,2023-04-25,2023,League,Narendra Modi Stadium,Ahmedabad,Mumbai Indians,Gujarat Titans,208,Gujarat Titans,runs,55.0,120
+1359510,2023-04-26,2023,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Kolkata Knight Riders,201,Kolkata Knight Riders,runs,21.0,120
+1359511,2023-04-27,2023,League,Sawai Mansingh Stadium,Jaipur,Chennai Super Kings,Rajasthan Royals,203,Rajasthan Royals,runs,32.0,120
+1359512,2023-04-28,2023,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Punjab Kings,Lucknow Super Giants,258,Lucknow Super Giants,runs,56.0,119
+1359513,2023-04-29,2023,League,Eden Gardens,Kolkata,Gujarat Titans,Kolkata Knight Riders,180,Gujarat Titans,wickets,7.0,107
+1359514,2023-04-29,2023,League,Arun Jaitley Stadium,Delhi,Delhi Capitals,Sunrisers Hyderabad,198,Sunrisers Hyderabad,runs,9.0,120
+1359515,2023-04-30,2023,League,MA Chidambaram Stadium,Chennai,Punjab Kings,Chennai Super Kings,201,Punjab Kings,wickets,4.0,120
+1359516,2023-04-30,2023,League,Wankhede Stadium,Mumbai,Mumbai Indians,Rajasthan Royals,213,Mumbai Indians,wickets,6.0,117
+1359517,2023-05-01,2023,League,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Royal Challengers Bengaluru,127,Royal Challengers Bengaluru,runs,18.0,119
+1359518,2023-05-02,2023,League,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Delhi Capitals,131,Delhi Capitals,runs,5.0,120
+1359520,2023-05-03,2023,League,Punjab Cricket Association IS Bindra Stadium,Chandigarh,Mumbai Indians,Punjab Kings,215,Mumbai Indians,wickets,6.0,113
+1359521,2023-05-04,2023,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Kolkata Knight Riders,172,Kolkata Knight Riders,runs,5.0,120
+1359522,2023-05-05,2023,League,Sawai Mansingh Stadium,Jaipur,Gujarat Titans,Rajasthan Royals,119,Gujarat Titans,wickets,9.0,83
+1359523,2023-05-06,2023,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Mumbai Indians,140,Chennai Super Kings,wickets,6.0,106
+1359524,2023-05-06,2023,League,Arun Jaitley Stadium,Delhi,Delhi Capitals,Royal Challengers Bengaluru,182,Delhi Capitals,wickets,7.0,100
+1359525,2023-05-07,2023,League,Narendra Modi Stadium,Ahmedabad,Lucknow Super Giants,Gujarat Titans,228,Gujarat Titans,runs,56.0,120
+1359526,2023-05-07,2023,League,Sawai Mansingh Stadium,Jaipur,Sunrisers Hyderabad,Rajasthan Royals,215,Sunrisers Hyderabad,wickets,4.0,120
+1359527,2023-05-08,2023,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Punjab Kings,180,Kolkata Knight Riders,wickets,5.0,120
+1359528,2023-05-09,2023,League,Wankhede Stadium,Mumbai,Mumbai Indians,Royal Challengers Bengaluru,200,Mumbai Indians,wickets,6.0,100
+1359529,2023-05-10,2023,League,MA Chidambaram Stadium,Chennai,Delhi Capitals,Chennai Super Kings,168,Chennai Super Kings,runs,27.0,120
+1359530,2023-05-11,2023,League,Eden Gardens,Kolkata,Rajasthan Royals,Kolkata Knight Riders,150,Rajasthan Royals,wickets,9.0,79
+1359531,2023-05-12,2023,League,Wankhede Stadium,Mumbai,Gujarat Titans,Mumbai Indians,219,Mumbai Indians,runs,27.0,120
+1359532,2023-05-13,2023,League,Rajiv Gandhi International Stadium,Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,183,Lucknow Super Giants,wickets,7.0,116
+1359533,2023-05-13,2023,League,Arun Jaitley Stadium,Delhi,Delhi Capitals,Punjab Kings,168,Punjab Kings,runs,31.0,120
+1359534,2023-05-14,2023,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Royal Challengers Bengaluru,172,Royal Challengers Bengaluru,runs,112.0,63
+1359535,2023-05-14,2023,League,MA Chidambaram Stadium,Chennai,Kolkata Knight Riders,Chennai Super Kings,145,Kolkata Knight Riders,wickets,6.0,111
+1359536,2023-05-15,2023,League,Narendra Modi Stadium,Ahmedabad,Sunrisers Hyderabad,Gujarat Titans,189,Gujarat Titans,runs,34.0,120
+1359537,2023-05-16,2023,League,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow,Mumbai Indians,Lucknow Super Giants,178,Lucknow Super Giants,runs,5.0,121
+1359538,2023-05-17,2023,League,Himachal Pradesh Cricket Association Stadium,Dharamsala,Punjab Kings,Delhi Capitals,214,Delhi Capitals,runs,15.0,120
+1359539,2023-05-18,2023,League,Rajiv Gandhi International Stadium,Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,187,Royal Challengers Bengaluru,wickets,8.0,116
+1359540,2023-05-19,2023,League,Himachal Pradesh Cricket Association Stadium,Dharamsala,Rajasthan Royals,Punjab Kings,188,Rajasthan Royals,wickets,4.0,118
+1359541,2023-05-20,2023,League,Arun Jaitley Stadium,Delhi,Delhi Capitals,Chennai Super Kings,224,Chennai Super Kings,runs,77.0,120
+1359542,2023-05-20,2023,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Lucknow Super Giants,177,Lucknow Super Giants,runs,1.0,120
+1359543,2023-05-21,2023,League,Wankhede Stadium,Mumbai,Mumbai Indians,Sunrisers Hyderabad,201,Mumbai Indians,wickets,8.0,108
+1359544,2023-05-21,2023,League,M Chinnaswamy Stadium,Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,198,Gujarat Titans,wickets,6.0,115
+1370350,2023-05-23,2023,Qualifier 1,MA Chidambaram Stadium,Chennai,Gujarat Titans,Chennai Super Kings,173,Chennai Super Kings,runs,15.0,120
+1370351,2023-05-24,2023,Eliminator,MA Chidambaram Stadium,Chennai,Lucknow Super Giants,Mumbai Indians,183,Mumbai Indians,runs,81.0,99
+1370352,2023-05-26,2023,Qualifier 2,Narendra Modi Stadium,Ahmedabad,Mumbai Indians,Gujarat Titans,234,Gujarat Titans,runs,62.0,110
+1422119,2024-03-22,2024,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,174,Chennai Super Kings,wickets,6.0,112
+1422120,2024-03-23,2024,League,Maharaja Yadavindra Singh International Cricket Stadium,Mohali,Punjab Kings,Delhi Capitals,175,Punjab Kings,wickets,4.0,116
+1422121,2024-03-23,2024,League,Eden Gardens,Kolkata,Sunrisers Hyderabad,Kolkata Knight Riders,209,Kolkata Knight Riders,runs,4.0,120
+1422122,2024-03-24,2024,League,Sawai Mansingh Stadium,Jaipur,Lucknow Super Giants,Rajasthan Royals,194,Rajasthan Royals,runs,20.0,120
+1422123,2024-03-24,2024,League,Narendra Modi Stadium,Ahmedabad,Mumbai Indians,Gujarat Titans,169,Gujarat Titans,runs,6.0,120
+1422124,2024-03-25,2024,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Punjab Kings,177,Royal Challengers Bengaluru,wickets,4.0,116
+1422125,2024-03-26,2024,League,MA Chidambaram Stadium,Chennai,Gujarat Titans,Chennai Super Kings,207,Chennai Super Kings,runs,63.0,120
+1422126,2024-03-27,2024,League,Rajiv Gandhi International Stadium,Hyderabad,Mumbai Indians,Sunrisers Hyderabad,278,Sunrisers Hyderabad,runs,31.0,120
+1422127,2024-03-28,2024,League,Sawai Mansingh Stadium,Jaipur,Delhi Capitals,Rajasthan Royals,186,Rajasthan Royals,runs,12.0,120
+1422128,2024-03-29,2024,League,M Chinnaswamy Stadium,Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,183,Kolkata Knight Riders,wickets,7.0,101
+1422129,2024-03-30,2024,League,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow,Punjab Kings,Lucknow Super Giants,200,Lucknow Super Giants,runs,21.0,120
+1422130,2024-03-31,2024,League,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Sunrisers Hyderabad,163,Gujarat Titans,wickets,7.0,115
+1422131,2024-03-31,2024,League,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,Chennai Super Kings,Delhi Capitals,192,Delhi Capitals,runs,20.0,120
+1422132,2024-04-01,2024,League,Wankhede Stadium,Mumbai,Rajasthan Royals,Mumbai Indians,126,Rajasthan Royals,wickets,6.0,93
+1422133,2024-04-02,2024,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Lucknow Super Giants,182,Lucknow Super Giants,runs,28.0,118
+1422134,2024-04-03,2024,League,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,Delhi Capitals,Kolkata Knight Riders,273,Kolkata Knight Riders,runs,106.0,105
+1422135,2024-04-04,2024,League,Narendra Modi Stadium,Ahmedabad,Punjab Kings,Gujarat Titans,200,Punjab Kings,wickets,3.0,119
+1422136,2024-04-05,2024,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Chennai Super Kings,166,Sunrisers Hyderabad,wickets,6.0,109
+1422137,2024-04-06,2024,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Royal Challengers Bengaluru,184,Rajasthan Royals,wickets,6.0,115
+1422138,2024-04-07,2024,League,Wankhede Stadium,Mumbai,Delhi Capitals,Mumbai Indians,235,Mumbai Indians,runs,29.0,120
+1422139,2024-04-07,2024,League,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow,Gujarat Titans,Lucknow Super Giants,164,Lucknow Super Giants,runs,33.0,114
+1426260,2024-04-08,2024,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Kolkata Knight Riders,138,Chennai Super Kings,wickets,7.0,106
+1426261,2024-04-09,2024,League,Maharaja Yadavindra Singh International Cricket Stadium,Mohali,Punjab Kings,Sunrisers Hyderabad,183,Sunrisers Hyderabad,runs,2.0,120
+1426262,2024-04-10,2024,League,Sawai Mansingh Stadium,Jaipur,Gujarat Titans,Rajasthan Royals,197,Gujarat Titans,wickets,3.0,120
+1426263,2024-04-11,2024,League,Wankhede Stadium,Mumbai,Mumbai Indians,Royal Challengers Bengaluru,197,Mumbai Indians,wickets,7.0,93
+1426264,2024-04-12,2024,League,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow,Delhi Capitals,Lucknow Super Giants,168,Delhi Capitals,wickets,6.0,109
+1426265,2024-04-13,2024,League,Maharaja Yadavindra Singh International Cricket Stadium,Mohali,Rajasthan Royals,Punjab Kings,148,Rajasthan Royals,wickets,3.0,119
+1426266,2024-04-14,2024,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Lucknow Super Giants,162,Kolkata Knight Riders,wickets,8.0,94
+1426267,2024-04-14,2024,League,Wankhede Stadium,Mumbai,Mumbai Indians,Chennai Super Kings,207,Chennai Super Kings,runs,20.0,120
+1426268,2024-04-15,2024,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Sunrisers Hyderabad,288,Sunrisers Hyderabad,runs,25.0,120
+1426269,2024-04-16,2024,League,Eden Gardens,Kolkata,Rajasthan Royals,Kolkata Knight Riders,224,Rajasthan Royals,wickets,2.0,120
+1426270,2024-04-17,2024,League,Narendra Modi Stadium,Ahmedabad,Delhi Capitals,Gujarat Titans,90,Delhi Capitals,wickets,6.0,53
+1426271,2024-04-18,2024,League,Maharaja Yadavindra Singh International Cricket Stadium,Mohali,Punjab Kings,Mumbai Indians,193,Mumbai Indians,runs,9.0,115
+1426272,2024-04-19,2024,League,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Chennai Super Kings,177,Lucknow Super Giants,wickets,8.0,114
+1426273,2024-04-20,2024,League,Arun Jaitley Stadium,Delhi,Delhi Capitals,Sunrisers Hyderabad,267,Sunrisers Hyderabad,runs,67.0,115
+1426274,2024-04-21,2024,League,Eden Gardens,Kolkata,Royal Challengers Bengaluru,Kolkata Knight Riders,223,Kolkata Knight Riders,runs,1.0,120
+1426275,2024-04-21,2024,League,Maharaja Yadavindra Singh International Cricket Stadium,Mohali,Gujarat Titans,Punjab Kings,143,Gujarat Titans,wickets,3.0,115
+1426276,2024-04-22,2024,League,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Mumbai Indians,180,Rajasthan Royals,wickets,9.0,112
+1426277,2024-04-23,2024,League,MA Chidambaram Stadium,Chennai,Lucknow Super Giants,Chennai Super Kings,211,Lucknow Super Giants,wickets,6.0,117
+1426278,2024-04-24,2024,League,Arun Jaitley Stadium,Delhi,Gujarat Titans,Delhi Capitals,225,Delhi Capitals,runs,4.0,120
+1426279,2024-04-25,2024,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Royal Challengers Bengaluru,207,Royal Challengers Bengaluru,runs,35.0,120
+1426280,2024-04-26,2024,League,Eden Gardens,Kolkata,Punjab Kings,Kolkata Knight Riders,262,Punjab Kings,wickets,8.0,112
+1426281,2024-04-27,2024,League,Arun Jaitley Stadium,Delhi,Mumbai Indians,Delhi Capitals,258,Delhi Capitals,runs,10.0,120
+1426282,2024-04-27,2024,League,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow,Rajasthan Royals,Lucknow Super Giants,197,Rajasthan Royals,wickets,7.0,114
+1426283,2024-04-28,2024,League,Narendra Modi Stadium,Ahmedabad,Royal Challengers Bengaluru,Gujarat Titans,201,Royal Challengers Bengaluru,wickets,9.0,96
+1426284,2024-04-28,2024,League,MA Chidambaram Stadium,Chennai,Sunrisers Hyderabad,Chennai Super Kings,213,Chennai Super Kings,runs,78.0,113
+1426285,2024-04-29,2024,League,Eden Gardens,Kolkata,Kolkata Knight Riders,Delhi Capitals,154,Kolkata Knight Riders,wickets,7.0,100
+1426286,2024-04-30,2024,League,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Mumbai Indians,145,Lucknow Super Giants,wickets,4.0,116
+1426287,2024-05-01,2024,League,MA Chidambaram Stadium,Chennai,Punjab Kings,Chennai Super Kings,163,Punjab Kings,wickets,7.0,107
+1426288,2024-05-02,2024,League,Rajiv Gandhi International Stadium,Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,202,Sunrisers Hyderabad,runs,1.0,120
+1426289,2024-05-03,2024,League,Wankhede Stadium,Mumbai,Mumbai Indians,Kolkata Knight Riders,170,Kolkata Knight Riders,runs,24.0,113
+1426290,2024-05-04,2024,League,M Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Gujarat Titans,148,Royal Challengers Bengaluru,wickets,4.0,82
+1426291,2024-05-05,2024,League,Himachal Pradesh Cricket Association Stadium,Dharamsala,Punjab Kings,Chennai Super Kings,168,Chennai Super Kings,runs,28.0,120
+1426292,2024-05-05,2024,League,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Kolkata Knight Riders,236,Kolkata Knight Riders,runs,98.0,97
+1426293,2024-05-06,2024,League,Wankhede Stadium,Mumbai,Mumbai Indians,Sunrisers Hyderabad,174,Mumbai Indians,wickets,7.0,104
+1426294,2024-05-07,2024,League,Arun Jaitley Stadium,Delhi,Rajasthan Royals,Delhi Capitals,222,Delhi Capitals,runs,20.0,120
+1426295,2024-05-08,2024,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Lucknow Super Giants,166,Sunrisers Hyderabad,wickets,10.0,58
+1426296,2024-05-09,2024,League,Himachal Pradesh Cricket Association Stadium,Dharamsala,Punjab Kings,Royal Challengers Bengaluru,242,Royal Challengers Bengaluru,runs,60.0,102
+1426297,2024-05-10,2024,League,Narendra Modi Stadium,Ahmedabad,Chennai Super Kings,Gujarat Titans,232,Gujarat Titans,runs,35.0,120
+1426298,2024-05-11,2024,League,Eden Gardens,Kolkata,Mumbai Indians,Kolkata Knight Riders,158,Kolkata Knight Riders,runs,18.0,97
+1426299,2024-05-12,2024,League,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Rajasthan Royals,142,Chennai Super Kings,wickets,5.0,110
+1426300,2024-05-12,2024,League,M Chinnaswamy Stadium,Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,188,Royal Challengers Bengaluru,runs,47.0,115
+1426302,2024-05-14,2024,League,Arun Jaitley Stadium,Delhi,Lucknow Super Giants,Delhi Capitals,209,Delhi Capitals,runs,19.0,120
+1426303,2024-05-15,2024,League,Barsapara Cricket Stadium,Guwahati,Punjab Kings,Rajasthan Royals,145,Punjab Kings,wickets,5.0,113
+1426305,2024-05-17,2024,League,Wankhede Stadium,Mumbai,Mumbai Indians,Lucknow Super Giants,215,Lucknow Super Giants,runs,18.0,120
+1426306,2024-05-18,2024,League,M Chinnaswamy Stadium,Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,219,Royal Challengers Bengaluru,runs,27.0,120
+1426307,2024-05-19,2024,League,Rajiv Gandhi International Stadium,Hyderabad,Sunrisers Hyderabad,Punjab Kings,215,Sunrisers Hyderabad,wickets,4.0,115
+1426309,2024-05-21,2024,Qualifier 1,Narendra Modi Stadium,Ahmedabad,Kolkata Knight Riders,Sunrisers Hyderabad,160,Kolkata Knight Riders,wickets,8.0,82
+1426310,2024-05-22,2024,Eliminator,Narendra Modi Stadium,Ahmedabad,Rajasthan Royals,Royal Challengers Bengaluru,173,Rajasthan Royals,wickets,4.0,114
+1426311,2024-05-24,2024,Qualifier 2,MA Chidambaram Stadium,Chennai,Rajasthan Royals,Sunrisers Hyderabad,176,Sunrisers Hyderabad,runs,36.0,120
+1426312,2024-05-26,2024,Final,MA Chidambaram Stadium,Chennai,Kolkata Knight Riders,Sunrisers Hyderabad,114,Kolkata Knight Riders,wickets,8.0,63
